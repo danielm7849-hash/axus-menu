@@ -1,0 +1,22 @@
+{
+  "bot": "Axus",
+  "updated": "2026-12-19",
+  "prefixes": [".", "!", "+", "-", "/"],
+  "categories": [
+    { "id": "utilidad", "name": "Utilidad" }
+  ],
+  "commands": [
+    {
+      "name": "ping",
+      "category": "utilidad",
+      "desc": "Revisa que Axus esté despierto y te manda una imagen con qué tan rápido responde: detección, llamada a Instagram, imagen y envío."
+    },
+    {
+      "name": "menu",
+      "display": "menú",
+      "aliases": ["help", "ayuda"],
+      "category": "utilidad",
+      "desc": "Te manda el link de esta página, con todos los comandos que Axus tiene."
+    }
+  ]
+}

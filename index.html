@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Axus · Menú de comandos</title>
+<meta name="description" content="Todos los comandos de Axus, el bot de Instagram. Busca, filtra y copia.">
+<meta name="theme-color" content="#121213">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Axus · Menú de comandos">
+<meta property="og:description" content="Todos los comandos del bot. Busca, filtra y copia.">
+<meta property="og:image" content="https://danielm7849-hash.github.io/axus-menu/assets/og.jpg">
+<meta property="og:url" content="https://danielm7849-hash.github.io/axus-menu/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23121213'/%3E%3Cpath d='M12 1l2 8.5L23 12l-9 2.5L12 23l-2-8.5L1 12l9-2.5z' fill='%23d4d4d6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=JetBrains+Mono:wght@500;700&family=Pirata+One&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#121213; --bg2:#1b1b1d; --panel:#161617;
+  --ink:#d6d6d8; --mute:#8d8d92; --line:rgba(214,214,218,.16);
+  --red:#b3241d; --red2:#d8372e;
+  --serif:"Cinzel","Trajan Pro","Times New Roman",serif;
+  --gothic:"Pirata One","UnifrakturCook","Old English Text MT",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg);scroll-behavior:smooth}
+body{
+  margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:
+    radial-gradient(120% 60% at 50% 0%, #26262a 0%, transparent 60%),
+    var(--bg);
+  min-height:100vh;padding-bottom:env(safe-area-inset-bottom);
+}
+/* grano */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.09;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+
+/* ── hero ── */
+.hero{position:relative;margin:0 -16px}
+.hero img{
+  display:block;width:100%;height:auto;
+  -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%),linear-gradient(to right,transparent 0,#000 9%,#000 91%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to bottom,#000 55%,transparent 100%),linear-gradient(to right,transparent 0,#000 9%,#000 91%,transparent 100%);
+  mask-composite:intersect;
+}
+.title{text-align:center;margin-top:-6px}
+.title h1{
+  margin:0;font:400 clamp(54px,15vw,86px)/.9 var(--gothic);color:var(--red);
+  letter-spacing:.01em;text-shadow:0 0 28px rgba(179,36,29,.28);
+}
+.title p{
+  margin:.7em 0 0;font:400 clamp(11px,3vw,13px)/1 var(--serif);
+  letter-spacing:.42em;padding-left:.42em;text-transform:uppercase;color:var(--ink);
+}
+.star{display:flex;align-items:center;gap:10px;color:var(--ink);margin:22px 0}
+.star::before,.star::after{content:"";flex:1;height:1px;background:linear-gradient(to right,transparent,var(--line) 30%,var(--line) 70%,transparent)}
+.star svg{width:16px;height:16px;flex:none;opacity:.9}
+
+/* ── prefijos ── */
+.lbl{font:400 11px/1 var(--serif);letter-spacing:.34em;text-transform:uppercase;color:var(--mute);text-align:center;margin:0 0 12px}
+.prefixes{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.prefixes button{
+  width:46px;height:46px;border:1px solid var(--line);background:rgba(255,255,255,.02);color:var(--ink);
+  font:700 20px/1 var(--mono);border-radius:2px;cursor:pointer;transition:.15s;
+}
+.prefixes button:hover{border-color:rgba(214,214,218,.4)}
+.prefixes button[aria-pressed="true"]{border-color:var(--red);color:#fff;background:rgba(179,36,29,.16);box-shadow:0 0 0 3px rgba(179,36,29,.12)}
+.hint{margin:12px 0 0;text-align:center;font-size:13px;color:var(--mute)}
+
+/* ── controles ── */
+.search{display:block;position:relative;margin-top:2px}
+.search input{
+  width:100%;height:50px;padding:0 16px 0 46px;border:1px solid var(--line);border-radius:2px;
+  background:rgba(0,0,0,.28);color:var(--ink);font:500 15px var(--mono);outline:none;
+}
+.search input::placeholder{color:#6c6c71}
+.search input:focus{border-color:rgba(214,214,218,.45)}
+.search svg{position:absolute;left:15px;top:16px;width:18px;height:18px;color:var(--mute)}
+.cats{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.cats[hidden]{display:none}
+.cats button{
+  padding:9px 14px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer;
+  font:400 11px/1 var(--serif);letter-spacing:.24em;text-transform:uppercase;border-radius:2px;transition:.15s;
+}
+.cats button[aria-pressed="true"]{color:var(--ink);border-color:rgba(214,214,218,.5);background:rgba(255,255,255,.05)}
+
+/* ── panel de comandos ── */
+.panel{
+  margin-top:22px;border:1px solid rgba(214,214,218,.24);background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(0,0,0,.2)),var(--panel);
+  box-shadow:0 0 0 5px var(--bg),0 0 0 6px rgba(214,214,218,.1),0 30px 60px -30px #000;
+  padding:4px 18px;
+}
+.cmd{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line);animation:in .35s both}
+.cmd:last-child{border-bottom:0}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.name{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.name .tag{font:700 22px/1.2 var(--mono);color:#f1f1f2;word-break:break-all}
+.name .tag i{font-style:normal;color:var(--red2)}
+.name .args{font:500 14px var(--mono);color:var(--mute)}
+.cat{font:400 10px/1 var(--serif);letter-spacing:.28em;text-transform:uppercase;color:var(--mute);margin-bottom:8px;display:block}
+.cat::before{content:"✦";color:var(--red);margin-right:9px;letter-spacing:0}
+.desc{grid-column:1/-1;margin:6px 0 0;color:#b9b9bd;font-size:15px}
+.alias{grid-column:1/-1;margin:8px 0 0;font:500 12px var(--mono);color:var(--mute)}
+.alias b{font:400 10px var(--serif);letter-spacing:.26em;text-transform:uppercase;margin-right:8px;font-weight:400}
+.alias code{color:#a8a8ad;margin-right:10px;cursor:pointer}
+.copy{
+  grid-row:1/3;grid-column:2;align-self:start;min-width:92px;height:40px;padding:0 14px;cursor:pointer;
+  border:1px solid rgba(214,214,218,.3);background:rgba(255,255,255,.03);color:var(--ink);border-radius:2px;
+  font:400 11px/1 var(--serif);letter-spacing:.24em;text-transform:uppercase;transition:.15s;
+}
+.copy:hover{border-color:rgba(214,214,218,.6);background:rgba(255,255,255,.07)}
+.copy.ok{border-color:var(--red);color:#fff;background:rgba(179,36,29,.25)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--red2);outline-offset:2px}
+.empty,.err{padding:34px 8px;text-align:center;color:var(--mute)}
+.empty b,.err b{display:block;font:400 30px var(--gothic);color:var(--red);margin-bottom:4px}
+.soon{margin:26px 0 0;text-align:center;font:400 11px/1.8 var(--serif);letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+
+footer{margin-top:34px;text-align:center;font:400 11px/2 var(--serif);letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+footer .star{margin:0 0 14px}
+
+@media (max-width:460px){
+  .panel{padding:2px 14px}
+  .copy{min-width:84px;padding:0 10px;letter-spacing:.18em}
+  .name .tag{font-size:21px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="st" viewBox="0 0 24 24"><path d="M12 0l2.2 9.8L24 12l-9.8 2.2L12 24l-2.2-9.8L0 12l9.8-2.2z" fill="currentColor"/></symbol>
+</svg>
+
+<div class="wrap">
+  <header>
+    <div class="hero"><img src="assets/hero.jpg" alt="Axus" width="1042" height="480" fetchpriority="high"></div>
+    <div class="title">
+      <h1>menú</h1>
+      <p>Lista de comandos</p>
+    </div>
+  </header>
+
+  <div class="star"><svg><use href="#st"/></svg></div>
+
+  <section aria-labelledby="pl">
+    <p class="lbl" id="pl">Prefijo</p>
+    <div class="prefixes" id="prefixes" role="group" aria-label="Prefijo"></div>
+    <p class="hint">Cualquiera de estos funciona en el chat. Toca uno y así se copian.</p>
+  </section>
+
+  <div class="star"><svg><use href="#st"/></svg></div>
+
+  <section aria-label="Comandos">
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="buscar comando…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Buscar comando">
+    </label>
+    <div class="cats" id="cats" hidden></div>
+    <div class="panel" id="list" aria-live="polite"></div>
+    <p class="soon" id="soon">Más comandos en camino</p>
+  </section>
+
+  <footer>
+    <div class="star"><svg><use href="#st"/></svg></div>
+    <div id="foot">Axus · bot de Instagram</div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var data=null, prefix=".", cat="all", q="";
+  var $=function(id){return document.getElementById(id)};
+  var list=$("list"), prefBox=$("prefixes"), catsBox=$("cats");
+
+  try{ var sp=localStorage.getItem("axus-prefix"); if(sp) prefix=sp; }catch(e){}
+
+  function fold(s){return (s||"").toString().normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
+  function el(tag,cls,text){var n=document.createElement(tag); if(cls) n.className=cls; if(text!=null) n.textContent=text; return n}
+
+  function copyText(t){
+    if(navigator.clipboard && window.isSecureContext){
+      return navigator.clipboard.writeText(t).catch(function(){return legacy(t)});
+    }
+    return legacy(t);
+  }
+  function legacy(t){
+    return new Promise(function(res,rej){
+      var a=document.createElement("textarea"); a.value=t; a.setAttribute("readonly","");
+      a.style.cssText="position:fixed;top:0;left:0;opacity:0"; document.body.appendChild(a);
+      a.select(); a.setSelectionRange(0,t.length);
+      var ok=false; try{ok=document.execCommand("copy")}catch(e){}
+      document.body.removeChild(a); ok?res():rej();
+    });
+  }
+  function flash(btn,txt){
+    var old=btn.dataset.t||btn.textContent; btn.dataset.t=old;
+    btn.textContent=txt; btn.classList.add("ok");
+    clearTimeout(btn._t); btn._t=setTimeout(function(){btn.textContent=old; btn.classList.remove("ok")},1400);
+  }
+  function doCopy(c,btn){
+    var t=prefix+(c.display||c.name)+(c.args?" ":"");
+    copyText(t).then(function(){flash(btn,"Copiado")},function(){flash(btn,"Mantén")});
+  }
+
+  function renderPrefixes(){
+    prefBox.textContent="";
+    data.prefixes.forEach(function(p){
+      var b=el("button",null,p); b.type="button"; b.setAttribute("aria-pressed",p===prefix);
+      b.setAttribute("aria-label","Prefijo "+p);
+      b.onclick=function(){prefix=p; try{localStorage.setItem("axus-prefix",p)}catch(e){}; renderPrefixes(); renderList()};
+      prefBox.appendChild(b);
+    });
+  }
+  function renderCats(){
+    var used={}; data.commands.forEach(function(c){used[c.category]=1});
+    var cs=data.categories.filter(function(c){return used[c.id]});
+    catsBox.hidden=cs.length<2; catsBox.textContent="";
+    if(cs.length<2) return;
+    [{id:"all",name:"Todos"}].concat(cs).forEach(function(c){
+      var b=el("button",null,c.name); b.type="button"; b.setAttribute("aria-pressed",c.id===cat);
+      b.onclick=function(){cat=c.id; renderCats(); renderList()};
+      catsBox.appendChild(b);
+    });
+  }
+  function catName(id){var f=data.categories.filter(function(c){return c.id===id})[0]; return f?f.name:id}
+
+  function renderList(){
+    list.textContent="";
+    var n=fold(q).replace(/^[.!+\-\/]+/,"").trim();
+    var items=data.commands.filter(function(c){
+      if(cat!=="all" && c.category!==cat) return false;
+      if(!n) return true;
+      var hay=fold([c.name,c.display,(c.aliases||[]).join(" "),c.desc,catName(c.category)].join(" "));
+      return hay.indexOf(n)!==-1;
+    });
+    if(!items.length){
+      var e=el("div","empty"); e.appendChild(el("b",null,"nada")); e.appendChild(document.createTextNode("Ningún comando se parece a eso."));
+      list.appendChild(e); return;
+    }
+    items.forEach(function(c,i){
+      var row=el("article","cmd"); row.style.animationDelay=(i*40)+"ms";
+      var left=el("div");
+      left.appendChild(el("span","cat",catName(c.category)));
+      var nm=el("div","name"), tag=el("span","tag"); tag.appendChild(el("i",null,prefix)); tag.appendChild(document.createTextNode(c.display||c.name));
+      nm.appendChild(tag); if(c.args) nm.appendChild(el("span","args",c.args));
+      left.appendChild(nm); row.appendChild(left);
+      var b=el("button","copy","Copiar"); b.type="button"; b.setAttribute("aria-label","Copiar "+prefix+(c.display||c.name));
+      b.onclick=function(){doCopy(c,b)}; row.appendChild(b);
+      row.appendChild(el("p","desc",c.desc));
+      if(c.aliases&&c.aliases.length){
+        var a=el("p","alias"); a.appendChild(el("b",null,"También"));
+        c.aliases.forEach(function(x){a.appendChild(el("code",null,prefix+x))});
+        row.appendChild(a);
+      }
+      list.appendChild(row);
+    });
+  }
+  function fmtDate(s){
+    var m=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"], p=(s||"").split("-");
+    return p.length===3? (+p[2])+" "+m[+p[1]-1]+" "+p[0] : "";
+  }
+  $("q").addEventListener("input",function(e){q=e.target.value; renderList()});
+
+  fetch("commands.json",{cache:"no-cache"}).then(function(r){if(!r.ok) throw 0; return r.json()}).then(function(d){
+    data=d;
+    if(data.prefixes.indexOf(prefix)<0) prefix=data.prefixes[0];
+    renderPrefixes(); renderCats(); renderList();
+    var n=data.commands.length;
+    $("foot").textContent=(data.bot||"Axus")+" · "+n+(n===1?" comando":" comandos")+(data.updated?" · "+fmtDate(data.updated):"");
+  }).catch(function(){
+    list.textContent=""; var e=el("div","err"); e.appendChild(el("b",null,"error"));
+    e.appendChild(document.createTextNode("No pude cargar los comandos. Intenta de nuevo en un momento."));
+    list.appendChild(e); $("soon").hidden=true;
+  });
+})();
+</script>
+</body>
+</html>
