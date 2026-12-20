@@ -1,6 +1,6 @@
 {
   "bot": "Axus",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "prefixes": [
     ".",
     "!",
@@ -16,6 +16,10 @@
     {
       "id": "reacciones",
       "name": "Reacciones"
+    },
+    {
+      "id": "grupo",
+      "name": "Grupo"
     }
   ],
   "commands": [
@@ -43,6 +47,50 @@
       "category": "reacciones",
       "desc": "Saluda a alguien con un GIF, o a todo el chat si no mencionas a nadie. Cuenta cuántas veces se han saludado.",
       "args": "@usuario"
+    },
+    {
+      "name": "bienvenida",
+      "aliases": [
+        "welcome"
+      ],
+      "category": "grupo",
+      "args": "[opción]",
+      "desc": "Saluda automáticamente a quien entra al grupo. Viene apagada y se configura por grupo. Solo los admins del grupo pueden cambiarla.",
+      "usos": [
+        {
+          "c": "bienvenida",
+          "t": "Muestra cómo está configurada."
+        },
+        {
+          "c": "bienvenida on",
+          "t": "La activa."
+        },
+        {
+          "c": "bienvenida off",
+          "t": "La apaga."
+        },
+        {
+          "c": "bienvenida mensaje",
+          "a": "tu texto",
+          "t": "Cambia el mensaje. Puedes usar {usuario}, {grupo} y {n} (cuántos hay en el grupo)."
+        },
+        {
+          "c": "bienvenida media",
+          "t": "Agrega una foto, GIF o video: mándalo al grupo y justo después escribe este comando."
+        },
+        {
+          "c": "bienvenida quitar",
+          "t": "Quita la foto, GIF o video."
+        },
+        {
+          "c": "bienvenida reset",
+          "t": "Vuelve al mensaje predeterminado."
+        },
+        {
+          "c": "bienvenida probar",
+          "t": "La muestra como saldría, sin esperar a que entre alguien."
+        }
+      ]
     }
   ]
 }
