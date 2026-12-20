@@ -1,9 +1,22 @@
 {
   "bot": "Axus",
   "updated": "2026-12-19",
-  "prefixes": [".", "!", "+", "-", "/"],
+  "prefixes": [
+    ".",
+    "!",
+    "+",
+    "-",
+    "/"
+  ],
   "categories": [
-    { "id": "utilidad", "name": "Utilidad" }
+    {
+      "id": "utilidad",
+      "name": "Utilidad"
+    },
+    {
+      "id": "reacciones",
+      "name": "Reacciones"
+    }
   ],
   "commands": [
     {
@@ -14,9 +27,22 @@
     {
       "name": "menu",
       "display": "menú",
-      "aliases": ["help", "ayuda"],
+      "aliases": [
+        "help",
+        "ayuda"
+      ],
       "category": "utilidad",
       "desc": "Te manda el link de esta página, con todos los comandos que Axus tiene."
+    },
+    {
+      "name": "hi",
+      "aliases": [
+        "hola",
+        "saludo"
+      ],
+      "category": "reacciones",
+      "desc": "Saluda a alguien con un GIF, o a todo el chat si no mencionas a nadie. Cuenta cuántas veces se han saludado.",
+      "args": "@usuario"
     }
   ]
 }
