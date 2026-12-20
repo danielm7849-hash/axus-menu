@@ -46,7 +46,8 @@
       ],
       "category": "reacciones",
       "desc": "Saluda a alguien con un GIF, o a todo el chat si no mencionas a nadie. Cuenta cuántas veces se han saludado.",
-      "args": "@usuario"
+      "args": "@usuario",
+      "nota": "con GIF"
     },
     {
       "name": "bienvenida",
@@ -55,6 +56,7 @@
       ],
       "category": "grupo",
       "args": "[opción]",
+      "nota": "solo admins",
       "desc": "Saluda automáticamente a quien entra al grupo. Viene apagada y se configura por grupo. Solo los admins del grupo pueden cambiarla.",
       "usos": [
         {
