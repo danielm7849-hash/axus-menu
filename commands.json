@@ -170,6 +170,105 @@
       "category": "reacciones",
       "nota": "con GIF",
       "desc": "Te pones a llorar con un GIF. No lleva @. Lleva la cuenta de tus llantos en el chat."
+    },
+    {
+      "name": "hug",
+      "aliases": [
+        "abrazo",
+        "abrazar"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das un abrazo a alguien del chat, con GIF. Cuenta cuántos abrazos se han dado. No sirve contigo mismo."
+    },
+    {
+      "name": "bite",
+      "aliases": [
+        "morder",
+        "mordida"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das una mordida a alguien del chat, con GIF. Cuenta cuántas mordidas se han dado. No sirve contigo mismo."
+    },
+    {
+      "name": "poke",
+      "aliases": [
+        "picar",
+        "toquecito"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das un toquecito a alguien del chat para llamar su atención, con GIF. Cuenta cuántos toquecitos se han dado. No sirve contigo mismo."
+    },
+    {
+      "name": "laugh",
+      "aliases": [
+        "risa",
+        "carcajada"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Te ríes, solo o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces se han reído juntos; si no, cuenta tus risas en el chat.",
+      "usos": [
+        {
+          "c": "laugh",
+          "t": "Te ríes tú solo. Lleva la cuenta de tus risas en el chat."
+        },
+        {
+          "c": "laugh",
+          "a": "@usuario",
+          "t": "Te ríes con esa persona. Cuenta las veces que se han reído juntos."
+        }
+      ]
+    },
+    {
+      "name": "cuddle",
+      "aliases": [
+        "acurrucar",
+        "acurruco"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Te acurrucas, solo o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces se han acurrucado; si no, cuenta tus acurrucos en el chat.",
+      "usos": [
+        {
+          "c": "cuddle",
+          "t": "Te acurrucas tú solo. Lleva la cuenta en el chat."
+        },
+        {
+          "c": "cuddle",
+          "a": "@usuario",
+          "t": "Te acurrucas con esa persona. Cuenta las veces que se han acurrucado."
+        }
+      ]
+    },
+    {
+      "name": "angry",
+      "aliases": [
+        "enojo",
+        "enojar"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Te enojas, en general o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces se han enojado entre ustedes; si no, cuenta tus enojos en el chat.",
+      "usos": [
+        {
+          "c": "angry",
+          "t": "Te enojas tú solo (con todo y con nada). Lleva la cuenta en el chat."
+        },
+        {
+          "c": "angry",
+          "a": "@usuario",
+          "t": "Te enojas con esa persona. Cuenta las veces que se han enojado."
+        }
+      ]
     }
   ]
 }
