@@ -369,6 +369,28 @@
           "t": "Comes con esa persona. Cuenta las comidas compartidas."
         }
       ]
+    },
+    {
+      "name": "avatar",
+      "aliases": [
+        "foto",
+        "pfp"
+      ],
+      "category": "utilidad",
+      "args": "[@usuario]",
+      "nota": "en HD",
+      "desc": "Manda la foto de perfil de alguien del chat en buena calidad, para que la puedas guardar. Sin @ manda la tuya. Funciona con cualquier persona del chat, y también con el bot.",
+      "usos": [
+        {
+          "c": "avatar",
+          "t": "Te manda tu propia foto de perfil."
+        },
+        {
+          "c": "avatar",
+          "a": "@usuario",
+          "t": "Manda la foto de perfil de esa persona."
+        }
+      ]
     }
   ]
 }
