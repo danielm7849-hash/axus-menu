@@ -138,6 +138,38 @@
           "t": "La muestra como saldría, sin esperar a que salga alguien."
         }
       ]
+    },
+    {
+      "name": "slap",
+      "aliases": [
+        "cachetada",
+        "bofetada"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le da una cachetada a alguien del chat, con GIF. Cuenta cuántas veces se han cacheteado. Si te la das a ti mismo, también sale (con humor)."
+    },
+    {
+      "name": "kiss",
+      "aliases": [
+        "beso",
+        "besar"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le da un beso a alguien del chat, con GIF. Cuenta cuántas veces se han besado. No sirve contigo mismo."
+    },
+    {
+      "name": "cry",
+      "aliases": [
+        "llorar",
+        "llanto"
+      ],
+      "category": "reacciones",
+      "nota": "con GIF",
+      "desc": "Te pones a llorar con un GIF. No lleva @. Lleva la cuenta de tus llantos en el chat."
     }
   ]
 }
