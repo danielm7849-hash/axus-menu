@@ -93,6 +93,51 @@
           "t": "La muestra como saldría, sin esperar a que entre alguien."
         }
       ]
+    },
+    {
+      "name": "despedida",
+      "aliases": [
+        "bye"
+      ],
+      "category": "grupo",
+      "args": "[opción]",
+      "nota": "solo admins",
+      "desc": "Se despide automáticamente de quien sale del grupo. Viene apagada y se configura por grupo. Solo los admins del grupo pueden cambiarla.",
+      "usos": [
+        {
+          "c": "despedida",
+          "t": "Muestra cómo está configurada."
+        },
+        {
+          "c": "despedida on",
+          "t": "La activa."
+        },
+        {
+          "c": "despedida off",
+          "t": "La apaga."
+        },
+        {
+          "c": "despedida mensaje",
+          "a": "tu texto",
+          "t": "Cambia el mensaje. Puedes usar {usuario}, {grupo} y {n} (cuántos quedan en el grupo)."
+        },
+        {
+          "c": "despedida media",
+          "t": "Agrega una foto, GIF o video: mándalo al grupo y justo después escribe este comando."
+        },
+        {
+          "c": "despedida quitar",
+          "t": "Quita la foto, GIF o video."
+        },
+        {
+          "c": "despedida reset",
+          "t": "Vuelve al mensaje predeterminado."
+        },
+        {
+          "c": "despedida probar",
+          "t": "La muestra como saldría, sin esperar a que salga alguien."
+        }
+      ]
     }
   ]
 }
