@@ -1,6 +1,6 @@
 {
   "bot": "Axus",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "prefixes": [
     ".",
     "!",
@@ -267,6 +267,106 @@
           "c": "angry",
           "a": "@usuario",
           "t": "Te enojas con esa persona. Cuenta las veces que se han enojado."
+        }
+      ]
+    },
+    {
+      "name": "punch",
+      "aliases": [
+        "golpe",
+        "golpear",
+        "pegar"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das un puñetazo a alguien del chat, con GIF. Cuenta cuántos golpes se han dado. No sirve contigo mismo."
+    },
+    {
+      "name": "dance",
+      "aliases": [
+        "bailar",
+        "baile"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Bailas, solo o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces han bailado juntos; si no, cuenta tus bailes en el chat.",
+      "usos": [
+        {
+          "c": "dance",
+          "t": "Bailas tú solo. Lleva la cuenta de tus bailes en el chat."
+        },
+        {
+          "c": "dance",
+          "a": "@usuario",
+          "t": "Bailas con esa persona. Cuenta las veces que han bailado juntos."
+        }
+      ]
+    },
+    {
+      "name": "run",
+      "aliases": [
+        "correr",
+        "huir"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Sales corriendo, en general o huyendo de alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces han huido entre ustedes; si no, cuenta tus escapadas en el chat.",
+      "usos": [
+        {
+          "c": "run",
+          "t": "Sales corriendo tú solo. Lleva la cuenta en el chat."
+        },
+        {
+          "c": "run",
+          "a": "@usuario",
+          "t": "Huyes de esa persona. Cuenta las veces que han huido entre ustedes."
+        }
+      ]
+    },
+    {
+      "name": "clap",
+      "aliases": [
+        "aplaudir",
+        "aplauso"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Aplaudes, en general o a alguien del chat, con GIF. Si pones a alguien, cuenta cuántos aplausos se han dado; si no, cuenta tus aplausos en el chat.",
+      "usos": [
+        {
+          "c": "clap",
+          "t": "Aplaudes sin dedicárselo a nadie. Lleva la cuenta en el chat."
+        },
+        {
+          "c": "clap",
+          "a": "@usuario",
+          "t": "Le aplaudes a esa persona. Cuenta los aplausos entre ustedes."
+        }
+      ]
+    },
+    {
+      "name": "eat",
+      "aliases": [
+        "comer",
+        "nom"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Te pones a comer, solo o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces han comido juntos; si no, cuenta tus comidas en el chat.",
+      "usos": [
+        {
+          "c": "eat",
+          "t": "Comes tú solo. Lleva la cuenta en el chat."
+        },
+        {
+          "c": "eat",
+          "a": "@usuario",
+          "t": "Comes con esa persona. Cuenta las comidas compartidas."
         }
       ]
     }
