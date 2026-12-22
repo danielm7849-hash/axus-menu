@@ -402,6 +402,28 @@
       "args": "@usuario",
       "nota": "con GIF",
       "desc": "Mandas al más allá a alguien del chat, con GIF y mucho drama. Cuenta cuántas veces se han matado. No sirve contigo mismo."
+    },
+    {
+      "name": "afk",
+      "aliases": [
+        "ausente",
+        "brb"
+      ],
+      "category": "utilidad",
+      "args": "[razón]",
+      "nota": "se quita solo",
+      "desc": "Avisas que no estás. Si alguien te menciona con tu @, el bot le dice desde hace cuánto estás AFK y tu razón. Cuando vuelves a escribir en el chat, el bot avisa que volviste y se quita solo. Funciona por chat.",
+      "usos": [
+        {
+          "c": "afk",
+          "t": "Te marcas AFK con la razón \"ocupado\"."
+        },
+        {
+          "c": "afk",
+          "a": "razón",
+          "t": "Te marcas AFK y el bot dice tu razón, por ejemplo: .afk comiendo."
+        }
+      ]
     }
   ]
 }
