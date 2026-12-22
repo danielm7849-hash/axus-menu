@@ -391,6 +391,17 @@
           "t": "Manda la foto de perfil de esa persona."
         }
       ]
+    },
+    {
+      "name": "kill",
+      "aliases": [
+        "matar",
+        "asesinar"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Mandas al más allá a alguien del chat, con GIF y mucho drama. Cuenta cuántas veces se han matado. No sirve contigo mismo."
     }
   ]
 }
