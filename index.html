@@ -15,7 +15,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23111113'/%3E%3Cpath d='M12 1l2 8.5L23 12l-9 2.5L12 23l-2-8.5L1 12l9-2.5z' fill='%23d4d4d6'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=JetBrains+Mono:wght@500;700&family=Permanent+Marker&family=Pirata+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@400;600&family=JetBrains+Mono:wght@500;700&family=Permanent+Marker&family=Pirata+One&display=swap" rel="stylesheet">
 <script>
 /* Pone el telón de la intro desde el primer instante (antes de que se pinte el menú). */
 (function(){var h=document.documentElement;h.classList.add("js");
@@ -27,6 +27,7 @@ setTimeout(function(){if(!window.AXS){h.classList.remove("intro-on");var i=docum
   --bg:#111113; --sheet:#1c1c1f; --ink:#ececee; --soft:#c9c9ce; --mute:#9d9da3; --faint:#6b6b72;
   --line:rgba(214,214,218,.17); --red:#c5281f; --red2:#e03a30;
   --serif:"Cinzel","Trajan Pro","Times New Roman",serif;
+  --titulo:"Anton","Impact","Arial Narrow",sans-serif;
   --gothic:"Pirata One","UnifrakturCook","Old English Text MT",Georgia,serif;
   --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --hand:"Permanent Marker","Segoe Print","Bradley Hand",cursive;
@@ -56,9 +57,8 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;op
   background:radial-gradient(circle,rgba(197,40,31,.30),transparent 62%);animation:pulse 5.5s ease-in-out infinite;will-change:opacity}
 @keyframes pulse{0%,100%{opacity:.3}50%{opacity:.85}}
 .title{text-align:center;margin-top:-6px}
-.title h1{margin:0;position:relative;display:inline-block;font:400 clamp(54px,15vw,86px)/.9 var(--gothic);color:var(--red);
+.title h1{margin:0;position:relative;display:inline-block;font:400 clamp(60px,19vw,104px)/1 var(--titulo);letter-spacing:.07em;padding-left:.07em;color:var(--red);text-shadow:0 0 34px rgba(197,40,31,.3);
   animation:rise 1s var(--ease) .5s both}
-.title p{margin:.7em 0 0;font:400 clamp(11px,3vw,13px)/1 var(--serif);letter-spacing:.42em;padding-left:.42em;text-transform:uppercase;color:var(--ink);animation:rise 1s var(--ease) .75s both}
 @keyframes rise{from{opacity:0;transform:translateY(16px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
 @keyframes flick{0%,40%,44%,100%{text-shadow:0 0 28px rgba(197,40,31,.3)}41%{text-shadow:0 0 6px rgba(197,40,31,.1);opacity:.78}42%{text-shadow:0 0 40px rgba(224,58,48,.6);opacity:1}43%{opacity:.85}}
 .title h1::before,.title h1::after{content:attr(data-text);position:absolute;inset:0;opacity:0;pointer-events:none}
@@ -70,13 +70,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;op
   -webkit-mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to right,transparent,#000 14%,#000 86%,transparent)}
 .ticker .belt{display:inline-block;animation:tick 42s linear infinite}
 .ticker span{font:400 11px/1 var(--serif);letter-spacing:.38em;text-transform:uppercase;color:var(--mute);margin-right:2.2em}
-.ticker span i{font-style:normal;color:var(--red);margin-right:2.2em;letter-spacing:0}
+.ticker span i{display:inline-block;width:5px;height:5px;background:var(--red);transform:rotate(45deg);margin:0 2.2em 1px 0;vertical-align:middle}
 @keyframes tick{to{transform:translateX(-50%)}}
 
 /* ── adornos ── */
 .star{display:flex;align-items:center;gap:10px;color:var(--ink);margin:18px 0}
-.star::before,.star::after{content:"";flex:1;height:6px;background:var(--rough) center/180px 6px repeat-x}
-.star svg{width:16px;height:16px;flex:none;opacity:.8}
+.star::before{content:"";flex:1;height:6px;background:var(--rough) center/180px 6px repeat-x}
 @keyframes tw{0%,100%{transform:scale(.8) rotate(0);opacity:.5}50%{transform:scale(1.25) rotate(45deg);opacity:1}}
 :root{--rough:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='6' viewBox='0 0 180 6'><path d='M0 3 C15 1 30 5 45 3 S75 1 90 3 S120 5 135 3 S165 2 180 3' fill='none' stroke='%23d6d6da' stroke-opacity='.26' stroke-width='1'/></svg>")}
 
@@ -349,13 +348,12 @@ html.js:not(.intro-on) #snd{display:grid}
   <header>
     <div class="hero"><img src="assets/banner.jpg" alt="Axus" width="1042" height="480" fetchpriority="high"></div>
     <div class="title">
-      <h1 data-text="menú">menú</h1>
-      <p>Archivo de comandos</p>
+      <h1 data-text="MENÚ">MENÚ</h1>
     </div>
-    <div class="ticker" aria-hidden="true"><div class="belt"><span><i>✦</i>Axus</span><span><i>✦</i>Bot de Instagram</span><span><i>✦</i>Prefijos . ! + - /</span><span><i>✦</i>Toca para copiar</span><span><i>✦</i>Axus</span><span><i>✦</i>Bot de Instagram</span><span><i>✦</i>Prefijos . ! + - /</span><span><i>✦</i>Toca para copiar</span></div></div>
+    <div class="ticker" aria-hidden="true"><div class="belt"><span><i></i>Axus</span><span><i></i>Bot de Instagram</span><span><i></i>Prefijos . ! + - /</span><span><i></i>Toca para copiar</span><span><i></i>Axus</span><span><i></i>Bot de Instagram</span><span><i></i>Prefijos . ! + - /</span><span><i></i>Toca para copiar</span></div></div>
   </header>
 
-  <div class="star"><svg><use href="#st"/></svg></div>
+  <div class="star"></div>
 
   <section aria-labelledby="pl">
     <p class="lbl" id="pl">Prefijo</p>
@@ -363,7 +361,7 @@ html.js:not(.intro-on) #snd{display:grid}
     <p class="hint">Cualquiera funciona en el chat. Toca uno y así se copian.</p>
   </section>
 
-  <div class="star"><svg><use href="#st"/></svg></div>
+  <div class="star"></div>
 
   <label class="search">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -377,7 +375,7 @@ html.js:not(.intro-on) #snd{display:grid}
   <p class="soon" id="soon">más comandos en camino…</p>
 
   <footer>
-    <div class="star"><svg><use href="#st"/></svg></div>
+    <div class="star"></div>
     <div id="foot">Axus · bot de Instagram</div>
     <div style="margin-top:6px"><span class="mk">†</span></div>
   </footer>
@@ -515,7 +513,7 @@ html.js:not(.intro-on) #snd{display:grid}
   async function run(){
     if(on&&AC&&AC.state!=="running"){ try{ await Promise.race([AC.resume(),new Promise(function(r){setTimeout(r,500)})]) }catch(e){} }
     if(on&&AC){ startDrone(.11); play("enter") }
-    cnt.textContent=AXS.count?AXS.count+" comandos":"archivo de comandos";
+    cnt.textContent=AXS.count?AXS.count+" comandos":"menú";
     if(!seen&&!calm){
       I.classList.add("writing"); play("scribble",0);
       await sleep(1050); play("scribble",1);
