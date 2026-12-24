@@ -437,7 +437,7 @@
       "category": "grupo",
       "args": "<tema>",
       "nota": "temas reales + al azar",
-      "desc": "Rankings del grupo. Con estos temas usa datos reales del chat (hasta 10 personas): mensajes (alias habladores), abrazos, besos, golpes, mordidas, mimos, risas, llantos, bailes y muertes. En abrazos, besos, golpes, mordidas, mimos y muertes puedes agregar \"recibidos\" para ver quién los recibe más. Con cualquier otro texto, Axus elige al azar entre 5 y 10 personas del chat y lo avisa. Los mensajes se cuentan desde que Axus está en el chat; no guarda lo que escribes, solo cuántos mensajes.",
+      "desc": "Rankings del grupo. Con estos temas usa datos reales del chat (hasta 10 personas): mensajes (alias habladores), abrazos, besos, golpes, mordidas, mimos, risas, llantos, bailes, muertes y ruleta (los más elegidos por .ruleta). En abrazos, besos, golpes, mordidas, mimos y muertes puedes agregar \"recibidos\" para ver quién los recibe más. Con cualquier otro texto, Axus elige al azar entre 5 y 10 personas del chat y lo avisa. Los mensajes se cuentan desde que Axus está en el chat; no guarda lo que escribes, solo cuántos mensajes.",
       "usos": [
         {
           "c": "top",
@@ -488,6 +488,32 @@
           "c": "ship",
           "a": "@usuario @usuario",
           "t": "La compatibilidad entre dos personas."
+        }
+      ]
+    },
+    {
+      "name": "ruleta",
+      "aliases": [
+        "roulette"
+      ],
+      "category": "diversion",
+      "args": "[título] [@usuario @usuario]",
+      "nota": "con tarjeta",
+      "desc": "Gira la ruleta y elige a alguien del chat al azar. El bot manda una tarjeta con la foto de perfil del elegido. Puedes ponerle un título (por ejemplo: .ruleta quién paga) y aparece en la tarjeta. Si mencionas a dos o más personas, elige solo entre ellas. No repite al mismo seguido y cuenta cuántas veces ha salido cada uno (mira .top ruleta).",
+      "usos": [
+        {
+          "c": "ruleta",
+          "t": "Elige a cualquiera del chat."
+        },
+        {
+          "c": "ruleta",
+          "a": "quién paga",
+          "t": "Elige a alguien y la tarjeta lleva tu título."
+        },
+        {
+          "c": "ruleta",
+          "a": "@usuario @usuario @usuario",
+          "t": "Elige solo entre las personas que menciones."
         }
       ]
     }
