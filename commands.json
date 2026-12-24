@@ -1,6 +1,6 @@
 {
   "bot": "Axus",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "prefixes": [
     ".",
     "!",
@@ -514,6 +514,95 @@
           "c": "ruleta",
           "a": "@usuario @usuario @usuario",
           "t": "Elige solo entre las personas que menciones."
+        }
+      ]
+    },
+    {
+      "name": "marry",
+      "aliases": [
+        "matrimonio",
+        "casar"
+      ],
+      "category": "diversion",
+      "args": "@usuario",
+      "nota": "acta de matrimonio",
+      "desc": "Le propones matrimonio a alguien del chat. La otra persona tiene 5 minutos para responder .si o .no. Si acepta, el bot manda un acta de matrimonio con las fotos de ambos, la fecha y el número del acta. Cada persona puede tener una sola pareja por chat. Para terminar, .divorcio.",
+      "usos": [
+        {
+          "c": "marry",
+          "a": "@usuario",
+          "t": "Le propones matrimonio. Esa persona responde con .si o .no."
+        }
+      ]
+    },
+    {
+      "name": "si",
+      "aliases": [
+        "acepto",
+        "aceptar"
+      ],
+      "category": "diversion",
+      "args": "",
+      "nota": "responde a .marry",
+      "desc": "Aceptas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente (dura 5 minutos). Al aceptar, el bot manda el acta de matrimonio.",
+      "usos": [
+        {
+          "c": "si",
+          "t": "Aceptas la propuesta pendiente."
+        }
+      ]
+    },
+    {
+      "name": "no",
+      "aliases": [
+        "rechazo",
+        "rechazar"
+      ],
+      "category": "diversion",
+      "args": "",
+      "nota": "responde a .marry",
+      "desc": "Rechazas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente.",
+      "usos": [
+        {
+          "c": "no",
+          "t": "Rechazas la propuesta pendiente."
+        }
+      ]
+    },
+    {
+      "name": "divorcio",
+      "aliases": [
+        "divorce"
+      ],
+      "category": "diversion",
+      "args": "",
+      "nota": "termina tu matrimonio",
+      "desc": "Termina tu matrimonio en este chat. El bot avisa cuántos días duró. Después puedes volver a casarte con quien quieras.",
+      "usos": [
+        {
+          "c": "divorcio",
+          "t": "Terminas tu matrimonio."
+        }
+      ]
+    },
+    {
+      "name": "pareja",
+      "aliases": [
+        "conyuge"
+      ],
+      "category": "diversion",
+      "args": "[@usuario]",
+      "nota": "con acta",
+      "desc": "Muestra con quién estás casado en este chat, con el acta de matrimonio y cuántos días llevan juntos. Con una mención, muestra la de esa persona.",
+      "usos": [
+        {
+          "c": "pareja",
+          "t": "Tu matrimonio."
+        },
+        {
+          "c": "pareja",
+          "a": "@usuario",
+          "t": "El matrimonio de otra persona."
         }
       ]
     }
