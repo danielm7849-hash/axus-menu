@@ -14,44 +14,156 @@
       "name": "Utilidad"
     },
     {
-      "id": "reacciones",
-      "name": "Reacciones"
-    },
-    {
       "id": "grupo",
       "name": "Grupo"
     },
     {
       "id": "diversion",
       "name": "Diversión"
+    },
+    {
+      "id": "reacciones",
+      "name": "Reacciones"
     }
   ],
   "commands": [
     {
-      "name": "ping",
-      "category": "utilidad",
-      "desc": "Revisa que Axus esté despierto y te manda una imagen con qué tan rápido responde: detección, llamada a Instagram, imagen y envío."
-    },
-    {
       "name": "menu",
-      "display": "menú",
       "aliases": [
         "help",
         "ayuda"
       ],
       "category": "utilidad",
-      "desc": "Te manda el link de esta página, con todos los comandos que Axus tiene."
+      "args": "",
+      "nota": "",
+      "desc": "Manda el enlace a este menú con todos los comandos.",
+      "usos": [
+        {
+          "c": "menu",
+          "t": "El bot responde con el enlace."
+        }
+      ]
     },
     {
-      "name": "hi",
+      "name": "ping",
+      "aliases": [],
+      "category": "utilidad",
+      "args": "",
+      "nota": "con tarjeta",
+      "desc": "Mide qué tan rápido responde el bot y manda una tarjeta con su estado: latencia, tiempo encendido y tiempos de proceso.",
+      "usos": [
+        {
+          "c": "ping",
+          "t": "Manda la tarjeta de estado."
+        }
+      ]
+    },
+    {
+      "name": "avatar",
       "aliases": [
-        "hola",
-        "saludo"
+        "foto",
+        "pfp"
       ],
-      "category": "reacciones",
-      "desc": "Saluda a alguien con un GIF, o a todo el chat si no mencionas a nadie. Cuenta cuántas veces se han saludado.",
-      "args": "@usuario",
-      "nota": "con GIF"
+      "category": "utilidad",
+      "args": "[@usuario]",
+      "nota": "en HD",
+      "desc": "Manda la foto de perfil de alguien del chat en buena calidad, para guardarla. Sin @ manda la tuya. También funciona con el bot.",
+      "usos": [
+        {
+          "c": "avatar",
+          "t": "Tu foto de perfil."
+        },
+        {
+          "c": "avatar",
+          "t": "La foto de esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "afk",
+      "aliases": [
+        "ausente",
+        "brb"
+      ],
+      "category": "utilidad",
+      "args": "[razón]",
+      "nota": "se quita solo",
+      "desc": "Avisas que no estás. Si alguien te menciona con tu @, el bot le dice desde hace cuánto estás AFK y tu razón. Cuando vuelves a escribir, el bot avisa que regresaste y se quita solo. Funciona por chat.",
+      "usos": [
+        {
+          "c": "afk",
+          "t": "Te pones AFK sin razón."
+        },
+        {
+          "c": "afk",
+          "t": "Te pones AFK con una razón.",
+          "a": "estoy en clase"
+        }
+      ]
+    },
+    {
+      "name": "sticker",
+      "aliases": [
+        "stiker"
+      ],
+      "category": "utilidad",
+      "args": "[circulo] [@usuario]",
+      "nota": "con imagen",
+      "desc": "Convierte una foto en sticker: borde blanco grueso y una leve inclinación, en PNG sin fondo. Usa la última foto del chat (de los últimos 30 minutos) o la foto a la que respondes, si el bot puede leerla. Con @usuario usa su foto de perfil. Instagram no deja al bot mandar stickers nativos, así que llega como imagen y, según la app, puede verse con fondo.",
+      "usos": [
+        {
+          "c": "sticker",
+          "t": "Convierte la última foto del chat en sticker."
+        },
+        {
+          "c": "sticker",
+          "t": "Lo mismo, pero con forma de círculo.",
+          "a": "circulo"
+        },
+        {
+          "c": "sticker",
+          "t": "Usa la foto de perfil de esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "top",
+      "aliases": [
+        "ranking"
+      ],
+      "category": "grupo",
+      "args": "<tema>",
+      "nota": "temas reales + al azar",
+      "desc": "Rankings del grupo. Con estos temas usa datos reales del chat (hasta 10 personas): mensajes (alias habladores), abrazos, besos, golpes, mordidas, mimos, risas, llantos, bailes, muertes y ruleta. En abrazos, besos, golpes, mordidas, mimos y muertes puedes añadir \"recibidos\" para ver quién los recibe más. Con cualquier otro texto elige al azar entre 5 y 10 personas. Los mensajes se cuentan desde que Axus está en el chat; no guarda lo que escribes, solo cuántos.",
+      "usos": [
+        {
+          "c": "top",
+          "t": "Ejemplo de ranking al azar con tu propio tema.",
+          "a": "los más guapos"
+        },
+        {
+          "c": "top",
+          "t": "Quién más escribe.",
+          "a": "mensajes"
+        },
+        {
+          "c": "top",
+          "t": "Quién da más abrazos.",
+          "a": "abrazos"
+        },
+        {
+          "c": "top",
+          "t": "Quién recibe más abrazos.",
+          "a": "abrazos recibidos"
+        },
+        {
+          "c": "top",
+          "t": "A quién ha elegido más la ruleta.",
+          "a": "ruleta"
+        }
+      ]
     },
     {
       "name": "bienvenida",
@@ -61,7 +173,7 @@
       "category": "grupo",
       "args": "[opción]",
       "nota": "solo admins",
-      "desc": "Saluda automáticamente a quien entra al grupo. Viene apagada y se configura por grupo. Solo los admins del grupo pueden cambiarla.",
+      "desc": "Saluda automáticamente a quien entra al grupo. Viene apagada y se configura por grupo. Solo los admins pueden cambiarla.",
       "usos": [
         {
           "c": "bienvenida",
@@ -77,8 +189,8 @@
         },
         {
           "c": "bienvenida mensaje",
-          "a": "tu texto",
-          "t": "Cambia el mensaje. Puedes usar {usuario}, {grupo} y {n} (cuántos hay en el grupo)."
+          "t": "Cambia el mensaje. Puedes usar {usuario}, {grupo} y {n} (cuántos hay en el grupo).",
+          "a": "tu texto"
         },
         {
           "c": "bienvenida media",
@@ -106,7 +218,7 @@
       "category": "grupo",
       "args": "[opción]",
       "nota": "solo admins",
-      "desc": "Se despide automáticamente de quien sale del grupo. Viene apagada y se configura por grupo. Solo los admins del grupo pueden cambiarla.",
+      "desc": "Se despide automáticamente de quien sale del grupo. Viene apagada y se configura por grupo. Solo los admins pueden cambiarla.",
       "usos": [
         {
           "c": "despedida",
@@ -122,8 +234,8 @@
         },
         {
           "c": "despedida mensaje",
-          "a": "tu texto",
-          "t": "Cambia el mensaje. Puedes usar {usuario}, {grupo} y {n} (cuántos quedan en el grupo)."
+          "t": "Cambia el mensaje. Puedes usar {usuario}, {grupo} y {n} (cuántos quedan en el grupo).",
+          "a": "tu texto"
         },
         {
           "c": "despedida media",
@@ -144,328 +256,6 @@
       ]
     },
     {
-      "name": "slap",
-      "aliases": [
-        "cachetada",
-        "bofetada"
-      ],
-      "category": "reacciones",
-      "args": "@usuario",
-      "nota": "con GIF",
-      "desc": "Le da una cachetada a alguien del chat, con GIF. Cuenta cuántas veces se han cacheteado. Si te la das a ti mismo, también sale (con humor)."
-    },
-    {
-      "name": "kiss",
-      "aliases": [
-        "beso",
-        "besar"
-      ],
-      "category": "reacciones",
-      "args": "@usuario",
-      "nota": "con GIF",
-      "desc": "Le da un beso a alguien del chat, con GIF. Cuenta cuántas veces se han besado. No sirve contigo mismo."
-    },
-    {
-      "name": "cry",
-      "aliases": [
-        "llorar",
-        "llanto"
-      ],
-      "category": "reacciones",
-      "nota": "con GIF",
-      "desc": "Te pones a llorar con un GIF. No lleva @. Lleva la cuenta de tus llantos en el chat."
-    },
-    {
-      "name": "hug",
-      "aliases": [
-        "abrazo",
-        "abrazar"
-      ],
-      "category": "reacciones",
-      "args": "@usuario",
-      "nota": "con GIF",
-      "desc": "Le das un abrazo a alguien del chat, con GIF. Cuenta cuántos abrazos se han dado. No sirve contigo mismo."
-    },
-    {
-      "name": "bite",
-      "aliases": [
-        "morder",
-        "mordida"
-      ],
-      "category": "reacciones",
-      "args": "@usuario",
-      "nota": "con GIF",
-      "desc": "Le das una mordida a alguien del chat, con GIF. Cuenta cuántas mordidas se han dado. No sirve contigo mismo."
-    },
-    {
-      "name": "poke",
-      "aliases": [
-        "picar",
-        "toquecito"
-      ],
-      "category": "reacciones",
-      "args": "@usuario",
-      "nota": "con GIF",
-      "desc": "Le das un toquecito a alguien del chat para llamar su atención, con GIF. Cuenta cuántos toquecitos se han dado. No sirve contigo mismo."
-    },
-    {
-      "name": "laugh",
-      "aliases": [
-        "risa",
-        "carcajada"
-      ],
-      "category": "reacciones",
-      "args": "[@usuario]",
-      "nota": "con GIF",
-      "desc": "Te ríes, solo o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces se han reído juntos; si no, cuenta tus risas en el chat.",
-      "usos": [
-        {
-          "c": "laugh",
-          "t": "Te ríes tú solo. Lleva la cuenta de tus risas en el chat."
-        },
-        {
-          "c": "laugh",
-          "a": "@usuario",
-          "t": "Te ríes con esa persona. Cuenta las veces que se han reído juntos."
-        }
-      ]
-    },
-    {
-      "name": "cuddle",
-      "aliases": [
-        "acurrucar",
-        "acurruco"
-      ],
-      "category": "reacciones",
-      "args": "[@usuario]",
-      "nota": "con GIF",
-      "desc": "Te acurrucas, solo o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces se han acurrucado; si no, cuenta tus acurrucos en el chat.",
-      "usos": [
-        {
-          "c": "cuddle",
-          "t": "Te acurrucas tú solo. Lleva la cuenta en el chat."
-        },
-        {
-          "c": "cuddle",
-          "a": "@usuario",
-          "t": "Te acurrucas con esa persona. Cuenta las veces que se han acurrucado."
-        }
-      ]
-    },
-    {
-      "name": "angry",
-      "aliases": [
-        "enojo",
-        "enojar"
-      ],
-      "category": "reacciones",
-      "args": "[@usuario]",
-      "nota": "con GIF",
-      "desc": "Te enojas, en general o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces se han enojado entre ustedes; si no, cuenta tus enojos en el chat.",
-      "usos": [
-        {
-          "c": "angry",
-          "t": "Te enojas tú solo (con todo y con nada). Lleva la cuenta en el chat."
-        },
-        {
-          "c": "angry",
-          "a": "@usuario",
-          "t": "Te enojas con esa persona. Cuenta las veces que se han enojado."
-        }
-      ]
-    },
-    {
-      "name": "punch",
-      "aliases": [
-        "golpe",
-        "golpear",
-        "pegar"
-      ],
-      "category": "reacciones",
-      "args": "@usuario",
-      "nota": "con GIF",
-      "desc": "Le das un puñetazo a alguien del chat, con GIF. Cuenta cuántos golpes se han dado. No sirve contigo mismo."
-    },
-    {
-      "name": "dance",
-      "aliases": [
-        "bailar",
-        "baile"
-      ],
-      "category": "reacciones",
-      "args": "[@usuario]",
-      "nota": "con GIF",
-      "desc": "Bailas, solo o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces han bailado juntos; si no, cuenta tus bailes en el chat.",
-      "usos": [
-        {
-          "c": "dance",
-          "t": "Bailas tú solo. Lleva la cuenta de tus bailes en el chat."
-        },
-        {
-          "c": "dance",
-          "a": "@usuario",
-          "t": "Bailas con esa persona. Cuenta las veces que han bailado juntos."
-        }
-      ]
-    },
-    {
-      "name": "run",
-      "aliases": [
-        "correr",
-        "huir"
-      ],
-      "category": "reacciones",
-      "args": "[@usuario]",
-      "nota": "con GIF",
-      "desc": "Sales corriendo, en general o huyendo de alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces han huido entre ustedes; si no, cuenta tus escapadas en el chat.",
-      "usos": [
-        {
-          "c": "run",
-          "t": "Sales corriendo tú solo. Lleva la cuenta en el chat."
-        },
-        {
-          "c": "run",
-          "a": "@usuario",
-          "t": "Huyes de esa persona. Cuenta las veces que han huido entre ustedes."
-        }
-      ]
-    },
-    {
-      "name": "clap",
-      "aliases": [
-        "aplaudir",
-        "aplauso"
-      ],
-      "category": "reacciones",
-      "args": "[@usuario]",
-      "nota": "con GIF",
-      "desc": "Aplaudes, en general o a alguien del chat, con GIF. Si pones a alguien, cuenta cuántos aplausos se han dado; si no, cuenta tus aplausos en el chat.",
-      "usos": [
-        {
-          "c": "clap",
-          "t": "Aplaudes sin dedicárselo a nadie. Lleva la cuenta en el chat."
-        },
-        {
-          "c": "clap",
-          "a": "@usuario",
-          "t": "Le aplaudes a esa persona. Cuenta los aplausos entre ustedes."
-        }
-      ]
-    },
-    {
-      "name": "eat",
-      "aliases": [
-        "comer",
-        "nom"
-      ],
-      "category": "reacciones",
-      "args": "[@usuario]",
-      "nota": "con GIF",
-      "desc": "Te pones a comer, solo o con alguien del chat, con GIF. Si pones a alguien, cuenta cuántas veces han comido juntos; si no, cuenta tus comidas en el chat.",
-      "usos": [
-        {
-          "c": "eat",
-          "t": "Comes tú solo. Lleva la cuenta en el chat."
-        },
-        {
-          "c": "eat",
-          "a": "@usuario",
-          "t": "Comes con esa persona. Cuenta las comidas compartidas."
-        }
-      ]
-    },
-    {
-      "name": "avatar",
-      "aliases": [
-        "foto",
-        "pfp"
-      ],
-      "category": "utilidad",
-      "args": "[@usuario]",
-      "nota": "en HD",
-      "desc": "Manda la foto de perfil de alguien del chat en buena calidad, para que la puedas guardar. Sin @ manda la tuya. Funciona con cualquier persona del chat, y también con el bot.",
-      "usos": [
-        {
-          "c": "avatar",
-          "t": "Te manda tu propia foto de perfil."
-        },
-        {
-          "c": "avatar",
-          "a": "@usuario",
-          "t": "Manda la foto de perfil de esa persona."
-        }
-      ]
-    },
-    {
-      "name": "kill",
-      "aliases": [
-        "matar",
-        "asesinar"
-      ],
-      "category": "reacciones",
-      "args": "@usuario",
-      "nota": "con GIF",
-      "desc": "Mandas al más allá a alguien del chat, con GIF y mucho drama. Cuenta cuántas veces se han matado. No sirve contigo mismo."
-    },
-    {
-      "name": "afk",
-      "aliases": [
-        "ausente",
-        "brb"
-      ],
-      "category": "utilidad",
-      "args": "[razón]",
-      "nota": "se quita solo",
-      "desc": "Avisas que no estás. Si alguien te menciona con tu @, el bot le dice desde hace cuánto estás AFK y tu razón. Cuando vuelves a escribir en el chat, el bot avisa que volviste y se quita solo. Funciona por chat.",
-      "usos": [
-        {
-          "c": "afk",
-          "t": "Te marcas AFK con la razón \"ocupado\"."
-        },
-        {
-          "c": "afk",
-          "a": "razón",
-          "t": "Te marcas AFK y el bot dice tu razón, por ejemplo: .afk comiendo."
-        }
-      ]
-    },
-    {
-      "name": "top",
-      "aliases": [
-        "ranking"
-      ],
-      "category": "grupo",
-      "args": "<tema>",
-      "nota": "temas reales + al azar",
-      "desc": "Rankings del grupo. Con estos temas usa datos reales del chat (hasta 10 personas): mensajes (alias habladores), abrazos, besos, golpes, mordidas, mimos, risas, llantos, bailes, muertes y ruleta (los más elegidos por .ruleta). En abrazos, besos, golpes, mordidas, mimos y muertes puedes agregar \"recibidos\" para ver quién los recibe más. Con cualquier otro texto, Axus elige al azar entre 5 y 10 personas del chat y lo avisa. Los mensajes se cuentan desde que Axus está en el chat; no guarda lo que escribes, solo cuántos mensajes.",
-      "usos": [
-        {
-          "c": "top",
-          "t": "Te muestra la lista de temas."
-        },
-        {
-          "c": "top",
-          "a": "mensajes",
-          "t": "Quiénes más hablan en el chat."
-        },
-        {
-          "c": "top",
-          "a": "abrazos",
-          "t": "Quiénes más abrazan, con el comando .hug."
-        },
-        {
-          "c": "top",
-          "a": "abrazos recibidos",
-          "t": "Quiénes más abrazos reciben."
-        },
-        {
-          "c": "top",
-          "a": "los más guapos",
-          "t": "Tema libre: Axus elige personas al azar y lo dice."
-        }
-      ]
-    },
-    {
       "name": "ship",
       "aliases": [
         "shipeo"
@@ -473,21 +263,21 @@
       "category": "diversion",
       "args": "[@usuario] [@usuario]",
       "nota": "con tarjeta",
-      "desc": "Mide la compatibilidad entre dos personas con un porcentaje al azar (casi nunca sale muy bajo ni muy alto) y manda una tarjeta con sus fotos de perfil, el nombre de la pareja y una frase. Con dos menciones junta a esas dos; con una, a ti con esa persona; sin nada, a ti con alguien del chat al azar. La misma pareja saca el mismo porcentaje durante el día.",
+      "desc": "Mide la compatibilidad entre dos personas con un porcentaje al azar y manda una tarjeta con sus fotos de perfil, el nombre de la pareja y una frase. Con dos menciones junta a esas dos; con una, a ti con esa persona; sin nada, a ti con alguien del chat. El porcentaje cambia cada vez que lo repites.",
       "usos": [
         {
           "c": "ship",
-          "t": "Te junta con alguien del chat al azar."
+          "t": "Tú con alguien del chat al azar."
         },
         {
           "c": "ship",
-          "a": "@usuario",
-          "t": "Tu compatibilidad con esa persona."
+          "t": "Tú con esa persona.",
+          "a": "@usuario"
         },
         {
           "c": "ship",
-          "a": "@usuario @usuario",
-          "t": "La compatibilidad entre dos personas."
+          "t": "Esas dos personas.",
+          "a": "@usuario @usuario"
         }
       ]
     },
@@ -499,7 +289,7 @@
       "category": "diversion",
       "args": "[título] [@usuario @usuario]",
       "nota": "con tarjeta",
-      "desc": "Gira la ruleta y elige a alguien del chat al azar. El bot manda una tarjeta con la foto de perfil del elegido. Puedes ponerle un título (por ejemplo: .ruleta quién paga) y aparece en la tarjeta. Si mencionas a dos o más personas, elige solo entre ellas. No repite al mismo seguido y cuenta cuántas veces ha salido cada uno (mira .top ruleta).",
+      "desc": "Gira la ruleta y elige a alguien del chat al azar, con una tarjeta con su foto de perfil. Puedes ponerle un título que sale en la tarjeta. Si mencionas a dos o más, elige solo entre ellas. No repite a la misma persona seguido y cuenta cuántas veces ha salido cada una (mira .top ruleta).",
       "usos": [
         {
           "c": "ruleta",
@@ -507,13 +297,13 @@
         },
         {
           "c": "ruleta",
-          "a": "quién paga",
-          "t": "Elige a alguien y la tarjeta lleva tu título."
+          "t": "Elige a alguien y la tarjeta lleva tu título.",
+          "a": "quién paga"
         },
         {
           "c": "ruleta",
-          "a": "@usuario @usuario @usuario",
-          "t": "Elige solo entre las personas que menciones."
+          "t": "Elige solo entre las personas que menciones.",
+          "a": "@usuario @usuario @usuario"
         }
       ]
     },
@@ -526,12 +316,12 @@
       "category": "diversion",
       "args": "@usuario",
       "nota": "acta de matrimonio",
-      "desc": "Le propones matrimonio a alguien del chat. La otra persona tiene 5 minutos para responder .si o .no. Si acepta, el bot manda un acta de matrimonio con las fotos de ambos, la fecha y el número del acta. Cada persona puede tener una sola pareja por chat. Para terminar, .divorcio.",
+      "desc": "Le propones matrimonio a alguien del chat. Esa persona tiene 5 minutos para responder .si o .no. Si acepta, el bot manda un acta de matrimonio con las fotos de ambos, la fecha y el número del acta. Cada persona puede tener una sola pareja por chat. Para terminar, .divorcio.",
       "usos": [
         {
           "c": "marry",
-          "a": "@usuario",
-          "t": "Le propones matrimonio. Esa persona responde con .si o .no."
+          "t": "Le propones matrimonio a esa persona.",
+          "a": "@usuario"
         }
       ]
     },
@@ -544,7 +334,7 @@
       "category": "diversion",
       "args": "",
       "nota": "responde a .marry",
-      "desc": "Aceptas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente (dura 5 minutos). Al aceptar, el bot manda el acta de matrimonio.",
+      "desc": "Aceptas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente (dura 5 minutos). Al aceptar, el bot manda el acta.",
       "usos": [
         {
           "c": "si",
@@ -593,7 +383,7 @@
       "category": "diversion",
       "args": "[@usuario]",
       "nota": "con acta",
-      "desc": "Muestra con quién estás casado en este chat, con el acta de matrimonio y cuántos días llevan juntos. Con una mención, muestra la de esa persona.",
+      "desc": "Muestra con quién estás casado en este chat, con el acta y cuántos días llevan juntos. Con una mención, muestra la de esa persona.",
       "usos": [
         {
           "c": "pareja",
@@ -601,34 +391,328 @@
         },
         {
           "c": "pareja",
-          "a": "@usuario",
-          "t": "El matrimonio de otra persona."
+          "t": "El de esa persona.",
+          "a": "@usuario"
         }
       ]
     },
     {
-      "name": "sticker",
+      "name": "hug",
       "aliases": [
-        "stiker"
+        "abrazo",
+        "abrazar"
       ],
-      "category": "utilidad",
-      "args": "[circulo] [@usuario]",
-      "nota": "con imagen",
-      "desc": "Convierte una foto en sticker: borde blanco grueso, sombra y una leve inclinación. Usa la última foto que se mandó en el chat (de los últimos 30 minutos). Si respondes a una foto, intenta usar esa. Con @usuario usa su foto de perfil. Con la palabra círculo, el sticker sale redondo. Nota: Instagram no permite al bot enviar stickers con fondo transparente, así que llega como imagen.",
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das un abrazo a alguien del chat, con GIF. Cuenta cuántos abrazos se han dado. No sirve contigo mismo.",
       "usos": [
         {
-          "c": "sticker",
-          "t": "Convierte la última foto del chat en sticker."
+          "c": "hug",
+          "t": "Le das un abrazo a esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "kiss",
+      "aliases": [
+        "beso",
+        "besar"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das un beso a alguien del chat, con GIF. Cuenta cuántos besos se han dado. No sirve contigo mismo.",
+      "usos": [
+        {
+          "c": "kiss",
+          "t": "Le das un beso a esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "bite",
+      "aliases": [
+        "morder",
+        "mordida"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das una mordida a alguien del chat, con GIF. Cuenta cuántas mordidas se han dado. No sirve contigo mismo.",
+      "usos": [
+        {
+          "c": "bite",
+          "t": "Le das una mordida a esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "poke",
+      "aliases": [
+        "picar",
+        "toquecito"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das un toquecito a alguien del chat, con GIF. Cuenta cuántos toquecitos se han dado. No sirve contigo mismo.",
+      "usos": [
+        {
+          "c": "poke",
+          "t": "Le das un toquecito a esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "punch",
+      "aliases": [
+        "golpe",
+        "golpear",
+        "pegar"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das un puñetazo a alguien del chat, con GIF. Cuenta cuántos golpes se han dado. No sirve contigo mismo.",
+      "usos": [
+        {
+          "c": "punch",
+          "t": "Le das un puñetazo a esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "slap",
+      "aliases": [
+        "cachetada",
+        "bofetada"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Le das una cachetada a alguien del chat, con GIF. Cuenta cuántas cachetadas se han dado. Contigo mismo también sale, con humor.",
+      "usos": [
+        {
+          "c": "slap",
+          "t": "Le das una cachetada a esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "kill",
+      "aliases": [
+        "matar",
+        "asesinar"
+      ],
+      "category": "reacciones",
+      "args": "@usuario",
+      "nota": "con GIF",
+      "desc": "Mandas al más allá a alguien del chat, con GIF. Cuenta cuántas veces se han matado. No sirve contigo mismo.",
+      "usos": [
+        {
+          "c": "kill",
+          "t": "Mandas al más allá a esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "cry",
+      "aliases": [
+        "llorar",
+        "llanto"
+      ],
+      "category": "reacciones",
+      "args": "",
+      "nota": "con GIF",
+      "desc": "Te pones a llorar, con GIF. No lleva @. Lleva la cuenta de tus llantos en el chat.",
+      "usos": [
+        {
+          "c": "cry",
+          "t": "Lloras."
+        }
+      ]
+    },
+    {
+      "name": "laugh",
+      "aliases": [
+        "risa",
+        "carcajada"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Te ríes, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces se han reído juntos; sin nadie cuenta tus risas en el chat.",
+      "usos": [
+        {
+          "c": "laugh",
+          "t": "Lo haces tú solo."
         },
         {
-          "c": "sticker",
-          "a": "circulo",
-          "t": "Lo mismo, pero con forma de círculo."
+          "c": "laugh",
+          "t": "Lo haces con esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "cuddle",
+      "aliases": [
+        "acurrucar",
+        "acurruco"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Te acurrucas, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces se han acurrucado; sin nadie cuenta tus acurrucos en el chat.",
+      "usos": [
+        {
+          "c": "cuddle",
+          "t": "Lo haces tú solo."
         },
         {
-          "c": "sticker",
-          "a": "@usuario",
-          "t": "Hace el sticker con la foto de perfil de esa persona."
+          "c": "cuddle",
+          "t": "Lo haces con esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "angry",
+      "aliases": [
+        "enojo",
+        "enojar"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Te enojas, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces se han enojado entre ustedes; sin nadie cuenta tus enojos en el chat.",
+      "usos": [
+        {
+          "c": "angry",
+          "t": "Lo haces tú solo."
+        },
+        {
+          "c": "angry",
+          "t": "Lo haces con esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "dance",
+      "aliases": [
+        "bailar",
+        "baile"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Bailas, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces han bailado juntos; sin nadie cuenta tus bailes en el chat.",
+      "usos": [
+        {
+          "c": "dance",
+          "t": "Lo haces tú solo."
+        },
+        {
+          "c": "dance",
+          "t": "Lo haces con esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "run",
+      "aliases": [
+        "correr",
+        "huir"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Sales corriendo, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces han huido entre ustedes; sin nadie cuenta tus escapadas en el chat.",
+      "usos": [
+        {
+          "c": "run",
+          "t": "Lo haces tú solo."
+        },
+        {
+          "c": "run",
+          "t": "Lo haces con esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "clap",
+      "aliases": [
+        "aplaudir",
+        "aplauso"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Aplaudes, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántos aplausos se han dado; sin nadie cuenta tus aplausos en el chat.",
+      "usos": [
+        {
+          "c": "clap",
+          "t": "Lo haces tú solo."
+        },
+        {
+          "c": "clap",
+          "t": "Lo haces con esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "eat",
+      "aliases": [
+        "comer",
+        "nom"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Te pones a comer, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces han comido juntos; sin nadie cuenta tus comidas en el chat.",
+      "usos": [
+        {
+          "c": "eat",
+          "t": "Lo haces tú solo."
+        },
+        {
+          "c": "eat",
+          "t": "Lo haces con esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "hi",
+      "aliases": [
+        "hola",
+        "saludo"
+      ],
+      "category": "reacciones",
+      "args": "[@usuario]",
+      "nota": "con GIF",
+      "desc": "Saludas, a todo el chat o a alguien en concreto, con GIF.",
+      "usos": [
+        {
+          "c": "hi",
+          "t": "Saludas a todos."
+        },
+        {
+          "c": "hi",
+          "t": "Saludas a esa persona.",
+          "a": "@usuario"
         }
       ]
     }
