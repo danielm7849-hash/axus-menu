@@ -116,9 +116,9 @@
         "stiker"
       ],
       "category": "utilidad",
-      "args": "[circulo] [@usuario]",
-      "nota": "con imagen",
-      "desc": "Convierte una foto en sticker: borde blanco grueso y una leve inclinación, en PNG sin fondo. Usa la última foto del chat (de los últimos 30 minutos) o la foto a la que respondes, si el bot puede leerla. Con @usuario usa su foto de perfil. Instagram no deja al bot mandar stickers nativos, así que llega como imagen y, según la app, puede verse con fondo.",
+      "args": "[circulo|recorte] [@usuario]",
+      "nota": "sticker real",
+      "desc": "Convierte una foto en un sticker de Instagram, sin fondo. Usa la última foto del chat (de los últimos 30 minutos) o la de @usuario si lo mencionas. Normal: esquinas redondeadas con borde blanco. Con círculo: forma redonda. Con recorte: Instagram quita el fondo de la foto y deja solo a la persona o el objeto. Si Instagram no deja mandarlo como sticker, llega como imagen.",
       "usos": [
         {
           "c": "sticker",
@@ -126,8 +126,13 @@
         },
         {
           "c": "sticker",
-          "t": "Lo mismo, pero con forma de círculo.",
+          "t": "Sticker redondo.",
           "a": "circulo"
+        },
+        {
+          "c": "sticker",
+          "t": "Instagram recorta el fondo y deja solo lo importante.",
+          "a": "recorte"
         },
         {
           "c": "sticker",
