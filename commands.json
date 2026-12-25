@@ -1,6 +1,6 @@
 {
   "bot": "Axus",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "prefixes": [
     ".",
     "!",
@@ -603,6 +603,32 @@
           "c": "pareja",
           "a": "@usuario",
           "t": "El matrimonio de otra persona."
+        }
+      ]
+    },
+    {
+      "name": "sticker",
+      "aliases": [
+        "stiker"
+      ],
+      "category": "utilidad",
+      "args": "[circulo] [@usuario]",
+      "nota": "con imagen",
+      "desc": "Convierte una foto en sticker: borde blanco grueso, sombra y una leve inclinación. Usa la última foto que se mandó en el chat (de los últimos 30 minutos). Si respondes a una foto, intenta usar esa. Con @usuario usa su foto de perfil. Con la palabra círculo, el sticker sale redondo. Nota: Instagram no permite al bot enviar stickers con fondo transparente, así que llega como imagen.",
+      "usos": [
+        {
+          "c": "sticker",
+          "t": "Convierte la última foto del chat en sticker."
+        },
+        {
+          "c": "sticker",
+          "a": "circulo",
+          "t": "Lo mismo, pero con forma de círculo."
+        },
+        {
+          "c": "sticker",
+          "a": "@usuario",
+          "t": "Hace el sticker con la foto de perfil de esa persona."
         }
       ]
     }
