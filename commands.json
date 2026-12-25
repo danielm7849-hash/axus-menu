@@ -22,6 +22,10 @@
       "name": "Diversión"
     },
     {
+      "id": "economia",
+      "name": "Economía"
+    },
+    {
       "id": "reacciones",
       "name": "Reacciones"
     }
@@ -393,6 +397,27 @@
           "c": "pareja",
           "t": "El de esa persona.",
           "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "work",
+      "aliases": [
+        "trabajar",
+        "chamba"
+      ],
+      "category": "economia",
+      "args": "",
+      "nota": "cada 1 hora",
+      "desc": "Trabajas y ganas Arums, la moneda de Axus. El trabajo sale al azar: los básicos pagan poco y los raros pagan mucho, y a veces hay mal día (ganas la mitad) o propina (ganas extra). Puedes trabajar una vez cada hora. Cada mensaje y cada trabajo te dan experiencia: cuanto más nivel tienes, más fácil te salen los trabajos que mejor pagan. Todo es por chat: cada grupo tiene sus propias monedas y niveles.",
+      "usos": [
+        {
+          "c": "work",
+          "t": "Trabajas y ganas Arums. Muestra tu saldo y tu nivel."
+        },
+        {
+          "c": "chamba",
+          "t": "Es lo mismo, con otro nombre."
         }
       ]
     },
