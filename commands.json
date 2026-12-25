@@ -26,6 +26,10 @@
       "name": "Economía"
     },
     {
+      "id": "instagram",
+      "name": "Instagram"
+    },
+    {
       "id": "reacciones",
       "name": "Reacciones"
     }
@@ -418,6 +422,215 @@
         {
           "c": "chamba",
           "t": "Es lo mismo, con otro nombre."
+        }
+      ]
+    },
+    {
+      "name": "nota",
+      "aliases": [
+        "note"
+      ],
+      "category": "instagram",
+      "args": "<texto>",
+      "nota": "60 letras",
+      "desc": "Pone una nota en la cuenta de Axus, de máximo 60 letras. Dura 24 horas y reemplaza a la anterior. Con música busca la canción y la pone en la nota. No acepta enlaces, @ ni insultos. Tiene límites por persona y por día. Solo el dueño puede borrarla.",
+      "usos": [
+        {
+          "c": "nota",
+          "t": "Pone tu texto como nota.",
+          "a": "hoy me siento gótico"
+        },
+        {
+          "c": "nota musica",
+          "t": "Pone una nota con música. Escribe el nombre de la canción.",
+          "a": "believer"
+        },
+        {
+          "c": "nota borrar",
+          "t": "Quita la nota actual (solo el dueño)."
+        }
+      ]
+    },
+    {
+      "name": "historia",
+      "aliases": [
+        "story"
+      ],
+      "category": "instagram",
+      "args": "[texto]",
+      "nota": "con vista previa",
+      "desc": "Sube una historia a la cuenta de Axus. Con texto, el bot crea una tarjeta con una letra y un fondo elegantes y te la muestra antes de subir. Sin texto, usa la última foto que mandaste al chat (de los últimos 15 minutos); las fotos las tiene que aprobar el dueño antes de salir. Antes de subirla puedes cambiar el estilo y ponerle música. Tienes 5 minutos para terminarla.",
+      "usos": [
+        {
+          "c": "historia",
+          "t": "Crea una historia con tu texto y te muestra cómo queda.",
+          "a": "la noche guarda secretos"
+        },
+        {
+          "c": "historia",
+          "t": "Manda una foto al chat y luego escribe esto: la prepara para revisión."
+        }
+      ]
+    },
+    {
+      "name": "fondo",
+      "aliases": [],
+      "category": "instagram",
+      "args": "[1-6]",
+      "nota": "paso de .historia",
+      "desc": "Cambia el estilo de tu historia de texto mientras la armas. Hay seis: Sangre, Medianoche, Cripta, Ceniza, Rosa negra y Oro. Sin número, pasa al siguiente.",
+      "usos": [
+        {
+          "c": "fondo",
+          "t": "Pasa al siguiente estilo."
+        },
+        {
+          "c": "fondo",
+          "t": "Elige el estilo 6, Oro.",
+          "a": "6"
+        }
+      ]
+    },
+    {
+      "name": "musica",
+      "aliases": [],
+      "category": "instagram",
+      "args": "<canción>",
+      "nota": "paso de .historia",
+      "desc": "Agrega música a la historia que estás armando. Escribe el nombre de la canción y el bot la busca. Si no la encuentra, prueba con el artista. Es opcional.",
+      "usos": [
+        {
+          "c": "musica",
+          "t": "Busca y elige esa canción.",
+          "a": "believer imagine dragons"
+        }
+      ]
+    },
+    {
+      "name": "subir",
+      "aliases": [],
+      "category": "instagram",
+      "args": "",
+      "nota": "paso de .historia",
+      "desc": "Termina tu historia. Si es de texto, la sube al momento. Si es una foto, la manda al dueño para que la apruebe y te avisa en el chat cuando decida.",
+      "usos": [
+        {
+          "c": "subir",
+          "t": "Sube o manda a revisión tu historia."
+        }
+      ]
+    },
+    {
+      "name": "cancelar",
+      "aliases": [],
+      "category": "instagram",
+      "args": "",
+      "nota": "paso de .historia",
+      "desc": "Cancela la historia que estás armando.",
+      "usos": [
+        {
+          "c": "cancelar",
+          "t": "Descarta tu historia pendiente."
+        }
+      ]
+    },
+    {
+      "name": "like",
+      "aliases": [
+        "megusta"
+      ],
+      "category": "instagram",
+      "args": "<enlace>",
+      "nota": "con límite",
+      "desc": "Axus le da like a una publicación o reel de Instagram. Pega el enlace. Cada publicación recibe like una sola vez, y hay un límite de likes por persona y por día.",
+      "usos": [
+        {
+          "c": "like",
+          "t": "Le da like a esa publicación.",
+          "a": "https://www.instagram.com/p/XXXXX/"
+        }
+      ]
+    },
+    {
+      "name": "seguirme",
+      "aliases": [
+        "sigueme",
+        "followme"
+      ],
+      "category": "instagram",
+      "args": "",
+      "nota": "si me sigues",
+      "desc": "Axus te sigue de vuelta, pero solo si tú ya sigues la cuenta del bot. Si todavía no la sigues, te avisa.",
+      "usos": [
+        {
+          "c": "seguirme",
+          "t": "Te sigue de vuelta."
+        }
+      ]
+    },
+    {
+      "name": "aprobar",
+      "aliases": [],
+      "category": "instagram",
+      "args": "<número>",
+      "nota": "solo dueño",
+      "desc": "Aprueba la solicitud de una historia con foto. El bot la sube y avisa a quien la pidió. El número llega en el mensaje de la solicitud.",
+      "usos": [
+        {
+          "c": "aprobar",
+          "t": "Aprueba la solicitud número 3.",
+          "a": "3"
+        }
+      ]
+    },
+    {
+      "name": "denegar",
+      "aliases": [
+        "negar"
+      ],
+      "category": "instagram",
+      "args": "<número>",
+      "nota": "solo dueño",
+      "desc": "Rechaza la solicitud de una historia con foto y avisa a quien la pidió.",
+      "usos": [
+        {
+          "c": "denegar",
+          "t": "Rechaza la solicitud número 3.",
+          "a": "3"
+        }
+      ]
+    },
+    {
+      "name": "banear",
+      "aliases": [
+        "ban"
+      ],
+      "category": "instagram",
+      "args": "@usuario",
+      "nota": "solo dueño",
+      "desc": "Bloquea a alguien de las acciones de la cuenta (notas, historias, likes y seguir). El resto de comandos le siguen funcionando.",
+      "usos": [
+        {
+          "c": "banear",
+          "t": "Bloquea a esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "desbanear",
+      "aliases": [
+        "unban"
+      ],
+      "category": "instagram",
+      "args": "@usuario",
+      "nota": "solo dueño",
+      "desc": "Le devuelve el acceso a las acciones de la cuenta a alguien que estaba bloqueado.",
+      "usos": [
+        {
+          "c": "desbanear",
+          "t": "Quita el bloqueo.",
+          "a": "@usuario"
         }
       ]
     },
