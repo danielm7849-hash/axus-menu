@@ -15,7 +15,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23111113'/%3E%3Cpath d='M12 1l2 8.5L23 12l-9 2.5L12 23l-2-8.5L1 12l9-2.5z' fill='%23d4d4d6'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@400;600&family=JetBrains+Mono:wght@500;700&family=Permanent+Marker&family=Pirata+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@400;600&family=JetBrains+Mono:wght@500;700&family=Permanent+Marker&family=Pirata+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <script>
 /* Pone el telón de la intro desde el primer instante (antes de que se pinte el menú). */
 (function(){var h=document.documentElement;h.classList.add("js");
@@ -29,6 +29,7 @@ setTimeout(function(){if(!window.AXS){h.classList.remove("intro-on");var i=docum
   --serif:"Cinzel","Trajan Pro","Times New Roman",serif;
   --titulo:"Anton","Impact","Arial Narrow",sans-serif;
   --gothic:"Pirata One","UnifrakturCook","Old English Text MT",Georgia,serif;
+  --sg:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --hand:"Permanent Marker","Segoe Print","Bradley Hand",cursive;
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -156,17 +157,17 @@ html.js .entry.in{opacity:1;transform:none}
 .num::before{content:"Nº";font:400 8px var(--serif);letter-spacing:.12em;color:var(--faint);margin-right:2px;vertical-align:top;position:relative;top:-2px}
 .body{min-width:0}
 .ttl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;min-height:32px}
-.tag{font:700 22px/1.2 var(--mono);color:#f4f4f6;overflow-wrap:anywhere;transition:text-shadow .3s}
+.tag{font:700 24px/1.2 var(--sg);letter-spacing:.01em;color:#f4f4f6;overflow-wrap:anywhere;transition:text-shadow .3s}
 .tag i{font-style:normal;color:var(--red2);display:inline-block;animation:pop .45s cubic-bezier(.3,1.6,.5,1) both}
 @keyframes pop{from{transform:scale(.2) translateY(-6px);opacity:0}to{transform:none;opacity:1}}
 .head:hover .tag{text-shadow:0 0 18px rgba(224,58,48,.4)}
-.args{font:500 12.5px/1 var(--mono);color:var(--mute);border:1px dashed rgba(214,214,218,.3);border-radius:3px;padding:4px 7px;overflow-wrap:anywhere}
+.args{font:500 13px/1 var(--sg);color:var(--mute);border:1px dashed rgba(214,214,218,.3);border-radius:3px;padding:4px 7px;overflow-wrap:anywhere}
 .nota{font:400 14px/1 var(--hand);color:var(--red2);transform:rotate(-3deg);display:inline-block;white-space:nowrap;text-shadow:0 0 12px rgba(224,58,48,.35)}
-.desc{margin:6px 0 0;font-size:15px;line-height:1.55;color:var(--soft);overflow-wrap:anywhere}
+.desc{margin:6px 0 0;font:400 15.5px/1.55 var(--sg);color:var(--soft);overflow-wrap:anywhere}
 .entry.clamp:not(.open) .desc{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .alias{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:10px 0 0}
 .alias b{font:400 10px/1 var(--serif);letter-spacing:.26em;text-transform:uppercase;color:var(--faint);margin-right:2px}
-.alias code{font:500 12.5px/1 var(--mono);color:var(--soft);background:rgba(255,255,255,.05);border-radius:3px;padding:5px 7px}
+.alias code{font:500 13px/1 var(--sg);color:var(--soft);background:rgba(255,255,255,.05);border-radius:3px;padding:5px 7px}
 .tg{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font:400 11px/1 var(--serif);letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
 .tg svg{width:12px;height:12px;transition:transform .35s var(--ease)}
 .entry.open .tg svg{transform:rotate(180deg)}
@@ -193,9 +194,9 @@ html.js .entry.in{opacity:1;transform:none}
 .opt::before{content:"";position:absolute;left:-1px;top:8px;bottom:8px;width:2px;background:var(--red2);box-shadow:0 0 10px var(--red2);transform:scaleY(0);transition:transform .3s var(--ease)}
 .opt:hover::before,.opt.ok::before{transform:scaleY(1)}
 .opt:hover{background:rgba(255,255,255,.035)}
-.opt code{display:block;font:500 14px/1.45 var(--mono);color:#e8e8ea;overflow-wrap:anywhere}
+.opt code{display:block;font:700 15px/1.45 var(--sg);color:#e8e8ea;overflow-wrap:anywhere}
 .opt code em{font-style:normal;color:var(--mute)}
-.opt span{display:block;margin-top:2px;font-size:13.5px;line-height:1.45;color:var(--mute);overflow-wrap:anywhere}
+.opt span{display:block;margin-top:2px;font:400 14px/1.45 var(--sg);color:var(--mute);overflow-wrap:anywhere}
 .opt svg{width:16px;height:16px;margin:3px auto 0;color:var(--faint);transition:color .2s}
 .opt:hover svg{color:var(--ink)}
 .opt.ok{background:rgba(197,40,31,.14)}
