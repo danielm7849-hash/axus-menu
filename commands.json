@@ -604,7 +604,7 @@
       "category": "reacciones",
       "args": "@usuario",
       "nota": "con GIF",
-      "desc": "Le das un abrazo a alguien del chat, con GIF. Cuenta cuántos abrazos se han dado. No sirve contigo mismo.",
+      "desc": "Le das un abrazo a alguien del chat, con GIF. No muestra contador, pero se anota para el .top. No sirve contigo mismo.",
       "usos": [
         {
           "c": "hug",
@@ -622,7 +622,7 @@
       "category": "reacciones",
       "args": "@usuario",
       "nota": "con GIF",
-      "desc": "Le das un beso a alguien del chat, con GIF. Cuenta cuántos besos se han dado. No sirve contigo mismo.",
+      "desc": "Le das un beso a alguien del chat, con GIF. No muestra contador, pero se anota para el .top. No sirve contigo mismo.",
       "usos": [
         {
           "c": "kiss",
@@ -640,7 +640,7 @@
       "category": "reacciones",
       "args": "@usuario",
       "nota": "con GIF",
-      "desc": "Le das una mordida a alguien del chat, con GIF. Cuenta cuántas mordidas se han dado. No sirve contigo mismo.",
+      "desc": "Le das una mordida a alguien del chat, con GIF. No muestra contador, pero se anota para el .top. No sirve contigo mismo.",
       "usos": [
         {
           "c": "bite",
@@ -658,7 +658,7 @@
       "category": "reacciones",
       "args": "@usuario",
       "nota": "con GIF",
-      "desc": "Le das un toquecito a alguien del chat, con GIF. Cuenta cuántos toquecitos se han dado. No sirve contigo mismo.",
+      "desc": "Le das un toquecito a alguien del chat, con GIF. No muestra contador, pero se anota para el .top. No sirve contigo mismo.",
       "usos": [
         {
           "c": "poke",
@@ -677,7 +677,7 @@
       "category": "reacciones",
       "args": "@usuario",
       "nota": "con GIF",
-      "desc": "Le das un puñetazo a alguien del chat, con GIF. Cuenta cuántos golpes se han dado. No sirve contigo mismo.",
+      "desc": "Le das un puñetazo a alguien del chat, con GIF. No muestra contador, pero se anota para el .top. No sirve contigo mismo.",
       "usos": [
         {
           "c": "punch",
@@ -695,7 +695,7 @@
       "category": "reacciones",
       "args": "@usuario",
       "nota": "con GIF",
-      "desc": "Le das una cachetada a alguien del chat, con GIF. Cuenta cuántas cachetadas se han dado. Contigo mismo también sale, con humor.",
+      "desc": "Le das una cachetada a alguien del chat, con GIF. No muestra contador, pero se anota para el .top. Contigo mismo también sale, con humor.",
       "usos": [
         {
           "c": "slap",
@@ -713,7 +713,7 @@
       "category": "reacciones",
       "args": "@usuario",
       "nota": "con GIF",
-      "desc": "Mandas al más allá a alguien del chat, con GIF. Cuenta cuántas veces se han matado. No sirve contigo mismo.",
+      "desc": "Mandas al más allá a alguien del chat, con GIF. No muestra contador, pero se anota para el .top. No sirve contigo mismo.",
       "usos": [
         {
           "c": "kill",
@@ -731,7 +731,7 @@
       "category": "reacciones",
       "args": "",
       "nota": "con GIF",
-      "desc": "Te pones a llorar, con GIF. No lleva @. Lleva la cuenta de tus llantos en el chat.",
+      "desc": "Te pones a llorar, con GIF. No lleva @. No muestra contador, pero se anota para el .top.",
       "usos": [
         {
           "c": "cry",
@@ -748,7 +748,7 @@
       "category": "reacciones",
       "args": "[@usuario]",
       "nota": "con GIF",
-      "desc": "Te ríes, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces se han reído juntos; sin nadie cuenta tus risas en el chat.",
+      "desc": "Te ríes, solo o con alguien del chat, con GIF. No muestra contador, pero se anota para el .top.",
       "usos": [
         {
           "c": "laugh",
@@ -770,7 +770,7 @@
       "category": "reacciones",
       "args": "[@usuario]",
       "nota": "con GIF",
-      "desc": "Te acurrucas, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces se han acurrucado; sin nadie cuenta tus acurrucos en el chat.",
+      "desc": "Te acurrucas, solo o con alguien del chat, con GIF. No muestra contador, pero se anota para el .top.",
       "usos": [
         {
           "c": "cuddle",
@@ -792,7 +792,7 @@
       "category": "reacciones",
       "args": "[@usuario]",
       "nota": "con GIF",
-      "desc": "Te enojas, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces se han enojado entre ustedes; sin nadie cuenta tus enojos en el chat.",
+      "desc": "Te enojas, solo o con alguien del chat, con GIF. No muestra contador, pero se anota para el .top.",
       "usos": [
         {
           "c": "angry",
@@ -814,7 +814,7 @@
       "category": "reacciones",
       "args": "[@usuario]",
       "nota": "con GIF",
-      "desc": "Bailas, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces han bailado juntos; sin nadie cuenta tus bailes en el chat.",
+      "desc": "Bailas, solo o con alguien del chat, con GIF. No muestra contador, pero se anota para el .top.",
       "usos": [
         {
           "c": "dance",
@@ -836,7 +836,7 @@
       "category": "reacciones",
       "args": "[@usuario]",
       "nota": "con GIF",
-      "desc": "Sales corriendo, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces han huido entre ustedes; sin nadie cuenta tus escapadas en el chat.",
+      "desc": "Sales corriendo, solo o con alguien del chat, con GIF. No muestra contador, pero se anota para el .top.",
       "usos": [
         {
           "c": "run",
@@ -858,7 +858,7 @@
       "category": "reacciones",
       "args": "[@usuario]",
       "nota": "con GIF",
-      "desc": "Aplaudes, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántos aplausos se han dado; sin nadie cuenta tus aplausos en el chat.",
+      "desc": "Aplaudes, solo o con alguien del chat, con GIF. No muestra contador, pero se anota para el .top.",
       "usos": [
         {
           "c": "clap",
@@ -880,7 +880,7 @@
       "category": "reacciones",
       "args": "[@usuario]",
       "nota": "con GIF",
-      "desc": "Te pones a comer, solo o con alguien del chat, con GIF. Con @usuario cuenta cuántas veces han comido juntos; sin nadie cuenta tus comidas en el chat.",
+      "desc": "Te pones a comer, solo o con alguien del chat, con GIF. No muestra contador, pero se anota para el .top.",
       "usos": [
         {
           "c": "eat",
