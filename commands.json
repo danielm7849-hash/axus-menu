@@ -366,40 +366,6 @@
       ]
     },
     {
-      "name": "si",
-      "aliases": [
-        "acepto",
-        "aceptar"
-      ],
-      "category": "diversion",
-      "args": "",
-      "nota": "responde a .marry",
-      "desc": "Aceptas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente (dura 5 minutos). Al aceptar, el bot manda el acta.",
-      "usos": [
-        {
-          "c": "si",
-          "t": "Aceptas la propuesta pendiente."
-        }
-      ]
-    },
-    {
-      "name": "no",
-      "aliases": [
-        "rechazo",
-        "rechazar"
-      ],
-      "category": "diversion",
-      "args": "",
-      "nota": "responde a .marry",
-      "desc": "Rechazas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente.",
-      "usos": [
-        {
-          "c": "no",
-          "t": "Rechazas la propuesta pendiente."
-        }
-      ]
-    },
-    {
       "name": "work",
       "aliases": [
         "trabajar",
