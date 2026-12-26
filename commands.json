@@ -138,17 +138,17 @@
       ],
       "category": "grupo",
       "args": "<tema>",
-      "nota": "temas reales + al azar",
-      "desc": "Rankings del grupo. Con estos temas usa datos reales del chat (hasta 10 personas): mensajes (alias habladores), abrazos, besos, golpes, mordidas, mimos, risas, llantos, bailes, muertes y ruleta. En abrazos, besos, golpes, mordidas, mimos y muertes puedes añadir \"recibidos\" para ver quién los recibe más. Con cualquier otro texto elige al azar entre 5 y 10 personas. Los mensajes se cuentan desde que Unknown está en el chat; no guarda lo que escribes, solo cuántos.",
+      "nota": "tarjeta con fotos",
+      "desc": "Arma un Top 10 del grupo como imagen, con las fotos de perfil. Si escribes un tema con datos reales (mensajes, abrazos, besos, golpes, mordidas, mimos, risas, llantos, bailes, muertes o ruleta), el top sale de lo que de verdad pasó en el chat. Si escribes cualquier otra cosa, el bot elige personas al azar. Ejemplo: \".top los más guapos\" te da un top al azar con ese título. Cada vez la tarjeta cambia de color.",
       "usos": [
         {
           "c": "top",
-          "t": "Ejemplo de ranking al azar con tu propio tema.",
+          "t": "Top al azar con tu propio título.",
           "a": "los más guapos"
         },
         {
           "c": "top",
-          "t": "Quién más escribe.",
+          "t": "Quién más escribe en el chat.",
           "a": "mensajes"
         },
         {
