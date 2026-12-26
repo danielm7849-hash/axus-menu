@@ -1,6 +1,6 @@
 {
-  "bot": "Axus",
-  "updated": "2026-12-25",
+  "bot": "Unknown",
+  "updated": "2026-12-26",
   "prefixes": [
     ".",
     "!",
@@ -149,7 +149,7 @@
       "category": "grupo",
       "args": "<tema>",
       "nota": "temas reales + al azar",
-      "desc": "Rankings del grupo. Con estos temas usa datos reales del chat (hasta 10 personas): mensajes (alias habladores), abrazos, besos, golpes, mordidas, mimos, risas, llantos, bailes, muertes y ruleta. En abrazos, besos, golpes, mordidas, mimos y muertes puedes añadir \"recibidos\" para ver quién los recibe más. Con cualquier otro texto elige al azar entre 5 y 10 personas. Los mensajes se cuentan desde que Axus está en el chat; no guarda lo que escribes, solo cuántos.",
+      "desc": "Rankings del grupo. Con estos temas usa datos reales del chat (hasta 10 personas): mensajes (alias habladores), abrazos, besos, golpes, mordidas, mimos, risas, llantos, bailes, muertes y ruleta. En abrazos, besos, golpes, mordidas, mimos y muertes puedes añadir \"recibidos\" para ver quién los recibe más. Con cualquier otro texto elige al azar entre 5 y 10 personas. Los mensajes se cuentan desde que Unknown está en el chat; no guarda lo que escribes, solo cuántos.",
       "usos": [
         {
           "c": "top",
@@ -418,11 +418,11 @@
       "category": "economia",
       "args": "",
       "nota": "cada 1 hora",
-      "desc": "Trabajas y ganas Arums, la moneda de Axus. El trabajo sale al azar: los básicos pagan poco y los raros pagan mucho, y a veces hay mal día (ganas la mitad) o propina (ganas extra). Puedes trabajar una vez cada hora. Cada mensaje y cada trabajo te dan experiencia: cuanto más nivel tienes, más fácil te salen los trabajos que mejor pagan. Todo es por chat: cada grupo tiene sus propias monedas y niveles.",
+      "desc": "Trabajas y ganas Momentum, la moneda de Unknown. El trabajo sale al azar: los básicos pagan poco y los raros pagan mucho, y a veces hay mal día (ganas la mitad) o propina (ganas extra). Puedes trabajar una vez cada hora. Cada mensaje y cada trabajo te dan experiencia: cuanto más nivel tienes, más fácil te salen los trabajos que mejor pagan. Todo es por chat: cada grupo tiene sus propias monedas y niveles.",
       "usos": [
         {
           "c": "work",
-          "t": "Trabajas y ganas Arums. Muestra tu saldo y tu nivel."
+          "t": "Trabajas y ganas Momentum. Muestra tu saldo y tu nivel."
         },
         {
           "c": "chamba",
@@ -438,7 +438,7 @@
       "category": "instagram",
       "args": "<texto>",
       "nota": "60 letras",
-      "desc": "Pone una nota en la cuenta de Axus, de máximo 60 letras. Dura 24 horas y reemplaza a la anterior. Con música busca la canción y la pone en la nota. No acepta enlaces, @ ni insultos. Tiene límites por persona y por día. Solo el dueño puede borrarla.",
+      "desc": "Pone una nota en la cuenta de Unknown, de máximo 60 letras. Dura 24 horas y reemplaza a la anterior. Con música busca la canción y la pone en la nota. No acepta enlaces, @ ni insultos. Tiene límites por persona y por día. Solo el dueño puede borrarla.",
       "usos": [
         {
           "c": "nota",
@@ -464,7 +464,7 @@
       "category": "instagram",
       "args": "[texto]",
       "nota": "con vista previa",
-      "desc": "Sube una historia a la cuenta de Axus. Con texto, el bot crea una tarjeta con una letra y un fondo elegantes y te la muestra antes de subir. Sin texto, usa la última foto que mandaste al chat (de los últimos 15 minutos); las fotos las tiene que aprobar el dueño antes de salir. Antes de subirla puedes cambiar el estilo y ponerle música. Tienes 5 minutos para terminarla.",
+      "desc": "Sube una historia a la cuenta de Unknown. Con texto, el bot crea una tarjeta con una letra y un fondo elegantes y te la muestra antes de subir. Sin texto, usa la última foto que mandaste al chat (de los últimos 15 minutos); las fotos las tiene que aprobar el dueño antes de salir. Antes de subirla puedes cambiar el estilo y ponerle música. Tienes 5 minutos para terminarla.",
       "usos": [
         {
           "c": "historia",
@@ -547,7 +547,7 @@
       "category": "instagram",
       "args": "<enlace>",
       "nota": "con límite",
-      "desc": "Axus le da like a una publicación o reel de Instagram. Pega el enlace. Cada publicación recibe like una sola vez, y hay un límite de likes por persona y por día.",
+      "desc": "Unknown le da like a una publicación o reel de Instagram. Pega el enlace. Cada publicación recibe like una sola vez, y hay un límite de likes por persona y por día.",
       "usos": [
         {
           "c": "like",
@@ -565,7 +565,7 @@
       "category": "instagram",
       "args": "",
       "nota": "si me sigues",
-      "desc": "Axus te sigue de vuelta, pero solo si tú ya sigues la cuenta del bot. Si todavía no la sigues, te avisa.",
+      "desc": "Unknown te sigue de vuelta, pero solo si tú ya sigues la cuenta del bot. Si todavía no la sigues, te avisa.",
       "usos": [
         {
           "c": "seguirme",
