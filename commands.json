@@ -319,46 +319,12 @@
       "category": "diversion",
       "args": "@usuario",
       "nota": "acta de matrimonio",
-      "desc": "Le propones matrimonio a alguien del chat. Esa persona tiene 5 minutos para responder .si o .no. Si acepta, el bot manda un acta de matrimonio con las fotos de ambos, la fecha y el número del acta. Cada persona puede tener una sola pareja por chat. Para terminar, .divorcio.",
+      "desc": "Le propones matrimonio a alguien del chat. Esa persona tiene 5 minutos para responder .si (acepta) o .no (rechaza). Si acepta, el bot manda un acta de matrimonio con las fotos de ambos, la fecha y el número del acta. Cada persona puede tener una sola pareja por chat. Para terminar, .divorcio.",
       "usos": [
         {
           "c": "marry",
           "t": "Le propones matrimonio a esa persona.",
           "a": "@usuario"
-        }
-      ]
-    },
-    {
-      "name": "si",
-      "aliases": [
-        "acepto",
-        "aceptar"
-      ],
-      "category": "diversion",
-      "args": "",
-      "nota": "responde a .marry",
-      "desc": "Aceptas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente (dura 5 minutos). Al aceptar, el bot manda el acta.",
-      "usos": [
-        {
-          "c": "si",
-          "t": "Aceptas la propuesta pendiente."
-        }
-      ]
-    },
-    {
-      "name": "no",
-      "aliases": [
-        "rechazo",
-        "rechazar"
-      ],
-      "category": "diversion",
-      "args": "",
-      "nota": "responde a .marry",
-      "desc": "Rechazas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente.",
-      "usos": [
-        {
-          "c": "no",
-          "t": "Rechazas la propuesta pendiente."
         }
       ]
     },
@@ -396,6 +362,40 @@
           "c": "pareja",
           "t": "El de esa persona.",
           "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "si",
+      "aliases": [
+        "acepto",
+        "aceptar"
+      ],
+      "category": "diversion",
+      "args": "",
+      "nota": "responde a .marry",
+      "desc": "Aceptas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente (dura 5 minutos). Al aceptar, el bot manda el acta.",
+      "usos": [
+        {
+          "c": "si",
+          "t": "Aceptas la propuesta pendiente."
+        }
+      ]
+    },
+    {
+      "name": "no",
+      "aliases": [
+        "rechazo",
+        "rechazar"
+      ],
+      "category": "diversion",
+      "args": "",
+      "nota": "responde a .marry",
+      "desc": "Rechazas la propuesta de matrimonio que te hicieron con .marry. Solo funciona si tienes una propuesta pendiente.",
+      "usos": [
+        {
+          "c": "no",
+          "t": "Rechazas la propuesta pendiente."
         }
       ]
     },
