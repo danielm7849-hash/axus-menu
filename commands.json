@@ -387,6 +387,87 @@
       ]
     },
     {
+      "name": "saldo",
+      "aliases": [
+        "balance",
+        "bal",
+        "cartera",
+        "billetera"
+      ],
+      "category": "economia",
+      "args": "[@usuario]",
+      "nota": "con tarjeta",
+      "desc": "Te manda tu tarjeta con tu foto, tus Momentum, tu nivel y tu barra de experiencia. La tarjeta sale con el estilo que tengas puesto. Con @usuario ves la de otra persona. El saldo es por chat: cada grupo tiene el suyo.",
+      "usos": [
+        {
+          "c": "saldo",
+          "t": "Tu tarjeta de saldo."
+        },
+        {
+          "c": "saldo",
+          "t": "La tarjeta de esa persona.",
+          "a": "@usuario"
+        }
+      ]
+    },
+    {
+      "name": "tienda",
+      "aliases": [
+        "shop",
+        "store"
+      ],
+      "category": "economia",
+      "args": "",
+      "nota": "con imagen",
+      "desc": "Muestra la tienda de Unknown con todo lo que se puede comprar, cada cosa con su número y su precio. Por ahora hay estilos para tu tarjeta de .saldo; pronto habrá decoración de perfil e ítems. Con lo que compres aquí, usa .comprar.",
+      "usos": [
+        {
+          "c": "tienda",
+          "t": "Ves el catálogo con números y precios."
+        }
+      ]
+    },
+    {
+      "name": "comprar",
+      "aliases": [
+        "compra",
+        "buy"
+      ],
+      "category": "economia",
+      "args": "<número>",
+      "nota": "con Momentum",
+      "desc": "Compra con tus Momentum lo que quieras de la tienda. Pones el número que aparece en .tienda. Si no te alcanza, te dice cuánto te falta. Lo que compras es tuyo para siempre.",
+      "usos": [
+        {
+          "c": "comprar",
+          "t": "Compra el artículo con ese número de la tienda.",
+          "a": "3"
+        }
+      ]
+    },
+    {
+      "name": "estilo",
+      "aliases": [
+        "estilos",
+        "style"
+      ],
+      "category": "economia",
+      "args": "[número]",
+      "nota": "tarjeta de saldo",
+      "desc": "Elige con qué estilo se ve tu tarjeta de .saldo. Solo sirven los estilos que ya compraste (el Predeterminado es gratis). Sin número te muestra cuáles tienes y cuál está activo. Tu estilo te sigue a todos los grupos.",
+      "usos": [
+        {
+          "c": "estilo",
+          "t": "Ves tus estilos y el que tienes puesto."
+        },
+        {
+          "c": "estilo",
+          "t": "Pones ese estilo en tu tarjeta.",
+          "a": "2"
+        }
+      ]
+    },
+    {
       "name": "nota",
       "aliases": [
         "note"
