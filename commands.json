@@ -292,7 +292,7 @@
       "category": "diversion",
       "args": "[título] [@usuario @usuario]",
       "nota": "con tarjeta",
-      "desc": "Gira la ruleta y elige a alguien del chat al azar, con una tarjeta con su foto de perfil. Puedes ponerle un título que sale en la tarjeta. Si mencionas a dos o más, elige solo entre ellas. No repite a la misma persona seguido y cuenta cuántas veces ha salido cada una (mira .top ruleta).",
+      "desc": "Gira la ruleta y elige a alguien del chat al azar, con una tarjeta con su foto de perfil. Puedes ponerle una razón que sale en la tarjeta (máximo 40 letras). Si mencionas a dos o más, elige solo entre ellas. No repite a la misma persona seguido y cuenta cuántas veces ha salido cada una (mira .top ruleta).",
       "usos": [
         {
           "c": "ruleta",
